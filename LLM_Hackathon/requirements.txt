@@ -1,0 +1,16 @@
+# Core
+pandas
+
+# Web scraping
+requests
+beautifulsoup4
+playwright
+playwright-stealth
+
+# PDF parsing
+PyMuPDF  # comes from 'fitz'
+
+# Streamlit app
+streamlit
+
+lxml

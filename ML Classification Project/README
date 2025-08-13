@@ -1,0 +1,119 @@
+This project focuses on the classification and detection of defects on semiconductor wafers, with an emphasis on
+identifying dies located on scratches. The work combines thorough exploratory data analysis,
+advanced feature engineering, and targeted modeling strategies to address the extreme class imbalance inherent
+in the dataset. Leveraging ensemble learning, synthetic oversampling, and threshold tuning, the project aims to
+maximize the F1 score while maintaining computational efficiency, providing a robust foundation for future
+improvements in wafer defect detection.
+
+
+# The first step was, of course, data analysis in order to understand
+ the key aspects to focus on when building the model.
+ I complemented this initial analysis by running a simple model
+ (a Random Forest using the three basic features provided in the training set) to gain a clearer understanding
+ of the challenges the model would need to address.
+
+
+The initial data exploration revealed the following key figures:
+Total Samples: 10,415,400
+Unique Wafers: 4,200
+Total Defective Dies: 378,922
+Total Dies on Scratch: 80,319
+Average Defective Dies per Wafer: 90.22
+Standard Deviation: 42.33
+
+Random Forest classifier with the three basic features provided in the training set. The results were as follows:
+Precision: 0.0000
+Recall:    0.0000
+F1 Score:  0.0000
+
+These results made it clear that the main challenge would be to maximize the F1 score due to the extreme imbalance in the dataset. The Random Forest model initially achieved high accuracy, but this was simply because it labeled all samples as "not on a scratch." As a result, while the overall accuracy appeared high, it was clear that the model failed entirely whenever a die was actually part of a scratch.
+At this stage, I focused on identifying effective methods to improve the F1 score and defining a realistic target to aim for. During this process, I came across the paper "The Effect of Class Imbalance on Precision-Recall Curves" by Christopher K. I. Williams, which addresses this exact challenge. From this study, I understood that without enhancing the dataset with additional features, it would be difficult to push the F1 score beyond 0.1. This insight naturally led me to engineer the following features:
+
+bad_neighbors_count — Counts the number of defective neighboring dies using an 8-connected neighborhood approach.
+has_bad_neighbor — A binary indicator specifying whether a die has at least one defective neighbor.
+bad_density_r3, bad_density_r5, bad_density_r7 — Measures the number of defective dies within Euclidean radii of 3, 5, and 7 units, respectively.
+DieX_norm / DieY_norm — Normalized die coordinates to account for wafer size variations.
+distance_from_center — The normalized Euclidean distance of each die from the center of the wafer.
+xy_ratio — The ratio between normalized X and Y coordinates, providing spatial context.
+corner_indicator — A binary feature indicating whether a die is located near the wafer's corners.
+wafer_bad_count — Total number of defective dies on the wafer.
+wafer_bad_ratio — The percentage of defective dies relative to the total dies on each wafer.
+is_defected_wafer — A binary flag indicating wafers classified as highly defective based on a predefined threshold.
+defect_sequence — The length of continuous defective die sequences surrounding each die.
+scratch_orientation — Encodes the dominant orientation of scratches detected on the wafer.
+After engineering the new features, the next step was to design an effective modeling strategy to address the core challenge: improving the F1 score in the presence of extreme class imbalance.
+
+To tackle this, I chose a combination of approaches aimed at both enhancing the model's learning capabilities and compensating for the imbalance:
+
+Ensemble Modeling:
+I utilized a soft voting ensemble that combines two powerful classifiers — XGBoost and Random Forest. This approach leverages the strengths of both models:
+
+XGBoost’s ability to handle complex patterns and imbalanced data through the scale_pos_weight parameter.
+
+Random Forest’s robustness and resistance to overfitting.
+
+Handling Class Imbalance with SMOTE:
+Before training, I applied SMOTE (Synthetic Minority Over-sampling Technique) to artificially balance the dataset by generating synthetic examples of the minority class. This ensures that the model receives a more balanced view during training without losing valuable data.
+
+Threshold Tuning:
+Given that standard classification thresholds (like 0.5) are suboptimal in imbalanced scenarios, I systematically evaluated different thresholds to find the optimal balance between precision and recall, aiming to maximize the F1 score.
+
+Experimenting with scale_pos_weight:
+I conducted two experiments:
+
+One with a fixed scale_pos_weight value of 3.
+
+Another using a dynamically calculated weight based on the ratio of negative to positive samples in the resampled training set.
+
+This allowed me to compare whether manual tuning or adaptive weighting yields better performance in this specific context.
+
+The following code implements this strategy, followed by a comparison of the results achieved with fixed vs. dynamic weighting approaches.
+
+--- Threshold Tuning ---
+   Threshold  Precision    Recall        F1  Accuracy
+0       0.30   0.076087  0.807520  0.139071  0.922899
+1       0.35   0.096592  0.759462  0.171387  0.943368
+2       0.40   0.120084  0.719435  0.205815  0.957183
+3       0.45   0.138402  0.682707  0.230148  0.964778
+4       0.50   0.150176  0.646539  0.243737  0.969060
+5       0.55   0.160529  0.591571  0.252531  0.972994
+6       0.60   0.173629  0.507906  0.258790  0.977564
+7       0.65   0.190743  0.398655  0.258028  0.982319
+8       0.70   0.218547  0.284176  0.247077  0.986644
+
+Selected Threshold: 0.5999999999999999 | F1: 0.2588 | Precision: 0.1736 | Recall: 0.5079 | Accuracy: 0.9776
+
+--- Feature Importance ---
+bad_neighbors_count     0.724020
+bad_density_r3          0.072750
+defect_sequence         0.044920
+scratch_orientation     0.026937
+distance_from_center    0.026143
+DieY_norm               0.025970
+DieX_norm               0.024092
+xy_ratio                0.016913
+wafer_bad_ratio         0.016515
+wafer_bad_count         0.012576
+bad_density_r5          0.005201
+bad_density_r7          0.003964
+dtype: float32
+
+Predicting on Test Set...
+
+Predictions saved to scratch_predictions.csv
+
+Total runtime: 482.64 minutes
+
+Process finished with exit code 0
+
+conclusion:
+Achieving the F1 score I reached is a significant accomplishment, especially given the extreme class imbalance in the data—a fact also reflected in the referenced research paper.
+The model’s strong accuracy on the validation set further reinforces the quality of the results. Additionally, considering the runtime and the complexity of the dataset, the solution can be viewed as both highly effective and computationally efficient.
+
+Looking ahead, I believe there are two main directions worth exploring to further enhance the model's performance:
+
+First, a deeper analysis of the wafers themselves could prove valuable. Understanding whether certain wafers better represent typical wafer structures—while others are natural outliers—could allow for more targeted modeling. This would, of course, require a stronger domain knowledge of the wafer manufacturing process and the structural variations that can occur.
+
+Second, since the nature of scratches is fundamentally visual, it is likely that applying computer vision techniques to wafer imagery could significantly improve detection accuracy. While this would necessitate access to high-quality image data, it represents a promising direction for achieving even higher performance.
+
+Overall, the approach taken here lays a strong foundation, balancing technical effectiveness with practical considerations, and leaves clear avenues for future refinemen

@@ -1,0 +1,3981 @@
+﻿course_number,semester,credits,degree,language,attendance,description,takeaways,topics,grade_structure,other_info,exam,course_name
+80423,A,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture + exercise","
+We will study basic concepts in mathematical logic. We will cover propositional
+calculus and predicate calculus (first order logic).
+We will prove all the basic theorems (soundness, completeness, and compactness,
+both for propositional logic and for predicate logic).
+We will describe a deduction system and prove its properties.
+We will talk about some basic topics in model theory - complete theories,
+isomorphisms.
+In the remaining time we will describe some connections between those topics and
+other areas of mathematics.","
+The main goal of the course is to distinguish between syntax and semantics, and
+to study their connections.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will
+1) distinguish between semantic and syntactic objects and recognize their
+connections,
+2) define precisely the basic notions that we will introduce in class (proposition,
+formula, structure, connectives, quantifiers and others),
+3) be able to prove theorems from class: properness, completeness, compactness.
+4) be able to write a precise deduction using the deduction system presented in
+class.
+5) know how to use ""induction on the structure of the formula/sentence""","
+Propositional calculus. Logical connectives. Truth tables.
+Tautologies.
+Complete set of connectives.
+page 2 / 3
+The compactness theorem for propositional logic.
+The languages of predicate calculus (first order logic). Quantifiers.
+Terms and formulas.
+Free and bound variables.
+Structures.
+Satisfaction of formulas in structures.
+The theory of a set of structures.
+Models of a set of formulas.
+Deductions.
+The soundness theorem.
+Godel’s completeness theorem.
+The compactness theorem.
+In the remaining time, we will touch on different subjects such as model theory and
+games.
+We may learn more/other subjects.
+Required Reading:
+none
+Additional Reading Material:
+H. Enderton, A Mathematical Introduction to Logic","
+Written / Oral / Practical Exam 85 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %","
+Lecture recordings will be available after each class.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,MATHEMATICAL LOGIC (1)
+67720,A,3,2,English and Hebrew,"
+85
+Teaching arrangement and method of instruction: Lecture","
+The course concerns with Metric embedding theory and its applications. This is a
+field which took a central place in the theory of algorithms in recent years due to its
+many applications.","
+See learning outcomes.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Knowledge of the theory of metric embedding and its applications","
+Among the course topics are the following: Metric spaces, low distortion
+embedding, dimension reduction, low distortion embedding, embedding into
+normed spaces, probabilistic embedding of metrics into trees and its applications,
+metric Ramsey properties,, embedding of low average distortion, and nearest
+neighbor search.
+Required Reading:
+NA
+Additional Reading Material:
+Matousek's book - Lectures on Discrete Geometry, Chapter 15
+<http://moodle.cs.huji.ac.il/cs10/mod/resource/view.php?id&eq;3439>
+Deza-Laurent's book: Geometry of Cut and Metrics
+<http://moodle.cs.huji.ac.il/cs10/mod/resource/view.php?id&eq;3442>
+page 2 / 3","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+The course suits both Computer Science students as well as students of
+Mathematics.
+The course is intended for M.Sc. Registration of B.Sc. students requires lecturer's
+approval.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Metric Embedding Theory & its Algorithmic Applications
+67850,B,2,2,English,"
+80
+Teaching arrangement and method of instruction:","
+Over a million research papers are added every year in the fields of biology and
+medicine alone, joining millions of papers in other fields. Hospital databases hold
+large amounts of text describing patients' medical histories and physicians'
+decisions. This type of information has enormous potential for applications in
+science and medicine, such as discovering new drugs, assisting in making medical
+decisions such as diagnosis and treatment, predicting properties of molecules and
+materials, scientific search and recommendation engines, and more.
+The textual information in these domains is extremely rich and complex, and
+therefore requires advanced research in natural language processing and machine
+learning in order to extract value from it. In this course, students will present
+cutting-edge articles on the above topics, as well as leading papers from recent
+years.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Read, understand and present papers in the field. Get to know the forefront of
+research in the field as well as the fundamentals.","
+-
+Required Reading:
+-
+page 2 / 3
+Additional Reading Material:
+-",,"
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Seminar on Natural Language Processing Applications in Science and Medicine
+67513,B,3,2,Hebrew,"
+Teaching arrangement and method of instruction:","
+The students will learn about modern cryptocurrency design, attacks and models.","
+To understand the inner workings of cryptocurrency systems, and to be able to
+analyze their limitations. To gain basic tools to program smart contracts.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Students will be able to analyze cryptocurrency systems, and implement simple
+smart contracts securely","
+PoW security, mining, mining pools, anonymous cryptocurrencies, economic
+foundations, incentives and selfish mining, off chain transaction channels and the
+lightning network, DeFi platforms, Web3 & smart contracts
+Required Reading:
+None
+Additional Reading Material:","
+Written / Oral / Practical Exam 85 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %
+page 2 / 3","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Cryptocurrencies
+67200,B,5,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Frontal lectures + frontal
+exercise lessons + home assignments.","
+The course is an introdcution to digital hardware design and computer architecture
+concepts and design. The following topics will be covered:
+1. Introduction to computer Architecture :
+[Computer Elements, Moors’ law, ISA, Performance, Amdahl law]
+2. Number Representation [Integer, fix point and Floating Point – conversion, range
+and arithmetic]
+3. Introduction to semiconductors and transistor as switch. Building logic functions
+from transistors.
+4. Boolean algebra and combinatorial functions. Function minimization.
+Elementary and advanced logic functions.
+5. Combinatorial circuits. State machine taxonomy and concepts.
+Sequential Circuits and memory elements (latches and flip-flops).
+Synthesis of state machines.
+6. Timing of combinatorial and sequential circuits.
+7. HW description language fundamentals
+8. Introduction to processor architecture (C to assembly and binary, Van-Neumann
+vs. Harvard, CISC vs. RISC, architecture compatibility visible-ISA vs.
+mico-architectural point of views).
+Execution steps and MIPS Instruction set
+9. MIPS Implementation: Single cycle, Multi-cycle, Pipeline (including pipeline
+principals and hazards). Focus points : performance estimation, trade off
+understanding, circuit frequency, pipeline hazard elimination), Interrupts
+10. Memory hierarchy : problem, terms, taxonomy of misses, cache design,
+cache behavior under program examples, types of caches (direct, set-associative,
+fully associative).
+11. Virtual Memory : why do we need virtual memory, concepts, page mapping [flat
+and hierarchical], problems, memory management and TLB issues.
+12. Modern Computer Architectures: Parallelization methods, Super pipelining,
+page 2 / 5
+Vector Machines, Cache Coherency
+13. Selected topics of : prediction methods, IO Operation.","
+Familiarity with numbers representation methods, hardware elements and
+hardware design methods.
+Understanding the principles of computer architecture and implementation of a
+simple processor.
+Familiarity with advanced topics in architecture.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Design simple hardware systems.
+Analyze systems and processors computing systems having different
+microarchitectures.
+Analyze and make optimization to software to match different architectures.
+Understand the trade off of different architectural solutions.","
+1. Introduction to computer Architecture :
+[Computer Elements, Moors’ law, ISA, Performance, Amdahl law]
+2. Number Representation [Integer, fix point and Floating Point – conversion, range
+and arithmetic]
+3. Introduction to semiconductors and transistor as switch. Building logic functions
+from transistors.
+4. Boolean algebra and combinatorial functions. Function minimization.
+Elementary and advanced logic functions.
+5. Combinatorial circuits. State machine taxonomy and concepts.
+Sequential Circuits and memory elements (latches and flip-flops).
+Synthesis of state machines.
+6. Timing of combinatorial and sequential circuits.
+page 3 / 5
+7. HW description language fundamentals
+8. Introduction to processor architecture (C to assembly and binary, Van-Neumann
+vs. Harvard, CISC vs. RISC, architecture compatibility visible-ISA vs.
+mico-architectural point of views).
+Execution steps and MIPS Instruction set
+9. MIPS Implementation: Single cycle, Multi-cycle, Pipeline (including pipeline
+principals and hazards). Focus points : performance estimation, trade off
+understanding, circuit frequency, pipeline hazard elimination)
+10. Memory hierarchy : problem, terms, taxonomy of misses, cache design,
+cache behavior under program examples, types of caches (direct, set-associative,
+fully associative).
+11. Virtual Memory : why do we need virtual memory, concepts, page mapping [flat
+and hierarchical], problems, memory management and TLB issues.
+12. Modern Computer Architectures: Parallelization methods, Super pipelining,
+Vector Machines, Cache Coherency
+13. Selected topics of : prediction methods, Interrupts and IO Operation.
+Required Reading:
+N.A
+Additional Reading Material:
+""  – האוניברסיטה הפתוחה – ""מערכות ספרתיות
+– Computer Architecture and Design. The Hardware / Software Interface - Hennessy
+& Patterson
+– Computer Architecture a Quantitative Approach - Hennessy & Patterson
+– Hennessy, J. L., and D. A. Patterson. Computer Architecture: A Quantitative
+Approach, 3rd ed. San Mateo, CA: Morgan Kaufman, 2002. ISBN: 1558605967.","
+Written / Oral / Practical Exam 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %
+Mid-terms exams 10 %","
+page 4 / 5
+Home assignments (20%):
+Weighted average of home assignments:
+- 70%: 10-11 home assignment submitted. Average of top n-2 of the submitted
+home assignments.
+- 30%: two home assignments to be conducted in one interview (no submission).
+At least 65 is required in this weighted average.
+The mid-term quiz will be taken into account only if its grade is higher than the
+exam grade. If not than the final exam will be 80% of final grade.
+Exam grade of at least 60 is required to pass the course.
+Powered by TCPDF (www.tcpdf.org)
+page 5 / 5",True,Computer Architecture
+67609,A,5,1,Hebrew,"
+50
+Teaching arrangement and method of instruction: Lecture, recitation, and lab.","
+Introduction to Computer Graphics","
+See learning outcomes
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Define and represent geometric objects in two and three dimensions;
+Define and apply geometric transformations and common projections;
+Perform hidden surface removal;
+Represent and work with color on a computer;
+Compute color and shading of surfaces;
+Represent and work with smooth curves and surfaces;
+To understand the principles of physically-based animation;
+Understand and implement algorithms for photorealistic display.","
+See learning outcomes
+Required Reading:
+None
+Additional Reading Material:
+See here: http://moodle2.cs.huji.ac.il/nu22/course/view.php?id&eq;67609","
+page 2 / 3","
+In order to pass this course, one must pass the final exam (grade of 60 or higher),
+as well as submit all assignments and achieve a passing average grade in the
+assignments.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Computer Graphics
+67688,B,2,1,Hebrew,"
+100
+Teaching arrangement and method of instruction: Lecture and discussion","
+See Hebrew description","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+See Hebrew description","
+See Hebrew description
+Required Reading:
+TBA
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 50 %
+Active Participation / Team Assignment 30 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %","
+See Hebrew description
+Powered by TCPDF (www.tcpdf.org)
+page 2 / 2",True,A Guide for Information Revolutionists
+67826,B,2,2,English and Hebrew,"
+80
+Teaching arrangement and method of instruction: Lectures and home assignments","
+Matrix multiplication is a fundamental operation in many fields, such as machine
+learning, scientific simulations and graph algorithms. This raises the question; how
+fast can we multiply two matrices?
+To answer this question, fast matrix multiplication algorithms provide an interesting
+research field that uses algebraic, geometric, probabilistic, and machine learning
+based tools.","
+We will survey the variety of tools that help answer the question of the complexity
+of matrix multiplication.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Use the tools that appear in the research of matrix multiplication.","
+The topics will be selected from the list below:
+Fast matrix multiplication algorithms
+Basis transformations
+Computer aided search for new algorithms (ALS, SAT solvers, ML based, random
+walks, etc.)
+Trilinear aggregation
+APA (Arbitrary Precision Algorithms)
+Asymptotic Sum Inequality
+The laser method and its expansions
+The powers of CW tensor
+Lower bounds
+page 2 / 3
+Required Reading:
+None
+Additional Reading Material:","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+Graduate students are welcomed.
+Third year undergrads may join pending prior permission of the course's teachers.
+The course may be delivered via zoom.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Matrix Multiplication: Algorithms and Complexity
+80135,B,6,1,Hebrew,"
+none
+Teaching arrangement and method of instruction: Lecture + exercise + tutorial","
+Second semester of Linear Algebra - linear transformations, eigenvalues, Jordan
+canonical form, inner product spaces, bilinear forms.","
+Introduction to some other notions in Linear Algebra.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Feel acquainted with the formal-deductive structure, being able to write proofs and
+solve problems in linear algebra.","
+1. Polynomials
+2. Operators, eigenvectors and eigenvalues, direct sums, diagonalization,
+characteristic polynomial, Jordan normal form.
+3. Inner product spaces, operators on inner product spaces
+4. Bilinear and quadratic forms
+Other or additional topics may be studied.
+page 2 / 3
+Required Reading:
+none
+Additional Reading Material:
+K.Hoffman, R.Kunze,
+Linear Algebra","
+Written / Oral / Practical Exam 95 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 5 %","
+Grading schemes in semester A and semester B may be different. See the course
+regulations on the website in Moodle.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,LINEAR ALGEBRA (2)
+76909,A,4,2,English,"
+0
+page 2 / 3
+Teaching arrangement and method of instruction: Lecture and Recitation sessions","
+This course offers an in-depth exploration of the principles underlying learning in
+neural networks, with a strong emphasis on their biological foundations and
+relevance to neuroscience. The course is designed to provide a comprehensive
+understanding of both supervised and reinforcement learning, linking theoretical
+concepts with practical applications in artificial and biological neural systems.
+We begin by defining learning as an optimization problem and examining its
+implementation in the simplest neural unit—the binary perceptron. From there, we
+progressively build toward more complex architectures, including multilayer
+perceptrons, deep networks, and recurrent neural networks, modeled both
+mathematically and through simulations. We will explore how neuroscience has
+inspired the development of modern machine learning frameworks, such as
+convolutional neural networks, attention mechanisms, and transformers.
+In the final part of the course, we turn to reinforcement learning, exploring
+fundamental concepts such as the Markov Decision Process, value functions, and Q-
+learning. The biological relevance of reinforcement learning will also be discussed,
+drawing on recent research into how the brain solves problems related to planning
+and decision-making.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+1. Gain a strong theoretical understanding of supervised and reinforcement
+learning, including derivations of learning rules and convergence proofs.
+2. Calculate the capacity of simple learning models and understand their
+implications for neural network performance.
+3. Implement neural networks and learning algorithms through hands-on coding
+exercises.
+4. Explore how modern machine learning techniques, including Deep Learning and
+Reinforcement Learning, influence and are influenced by neuroscience research.","
+1. Introduction to statistical learning theory
+2. The binary perception McCulloch & Pitts; Binary classification; Perceptron
+learning; Capacity and Cover’s function counting theorem; Linear separability;
+3. Max-margin classification
+Optimal separating plane; KKT theorem; Support Vector Machines; Kernels,
+Learning with noise
+4. Learning in a neural layer
+Linear regression; Gradient descent; Universal function approximation theorem;
+Albus-Marr theory for the cerebellum
+5. Multilayer perceptron and Deep Learning
+The credit assignment problem; Backpropagation; Deep linear networks;
+Convolutional neural networks; Deep learning in neuroscience research
+6. Learning in recurrent networks
+Backpropagation through time; Reservoir computing; FORCE learning; Recurrent
+networks in neuroscience research; Introduction to LSTM, attention mechanisms
+and transformers.
+8. Reinforcement learning (RL)
+The planning problem; Markov Decision Process; The value function; Bellman
+optimality equation; TD learning; Q-learning; Deep Q-Learning; Distributional RL; RL
+in the brain.
+Required Reading:
+Will be given in class
+Additional Reading Material:","
+Written / Oral / Practical Exam 65 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 35 %","
+Home assignment grades and active participation will constitute at least 35% of
+the final course grade.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Neural Learning
+67562,B,3,2,Hebrew,"
+Teaching arrangement and method of instruction: Lectures.","
+Advanced course on topics and connections between computer science and
+physics, with applications to biological systems.","
+Acquaintance with the main problems of the field, and hands-on experience in
+implementing them.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The goal of this course is to broaden the set of mathematical tools, algorithmic
+techniques and knowledge base connecting CS-based and Physics-based
+approaches, with applications to biological systems.","
+This course will include topics such as:
+- Biological and physical networks, network comparison and matching
+- Information encoding and computation in biological dynamical systems
+- Optimal sensing
+- Cellular automata and spatial patterns
+- Classification and prediction in physical and biological systems
+Required Reading:
+-
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+page 2 / 3
+proposal 30 %
+Active Participation / Team Assignment 5 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 60 %
+Attendance / Participation in Field Excursion 5 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Dynamics Networks and Computation
+80424,B,3,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture+exercise","
+In the beginning of the 20th century mathematicians tried to find a complete
+system of axioms for the whole of mathematics and in particular for number theory.
+Godel showed that these efforts cannot succeed: Godel's incompleteness theorem
+says that in any reasonable system of axioms there is always a true statement
+which cannot be proved.
+In the course we will review the incompleteness theorems and relevant parts of
+recursion theory. We will also learn about Peano Arithmetic.
+In addition the course includes an introduction to model theory.","
+1) Prove Godel's incompleteness theorems.
+2) learning the axioms of PA.
+3) Understanding recursive functions.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+1) Formulate and prove Godel's first and second incompleteness theorems.
+2) Answer claims asserting implications of said theorems to the universe beyond
+their precise mathematical meaning.
+3) Prove some basic facts about models of PA.
+4) Understand the connection to recursive functions and computability.","
+This is a list of some of the subjects that will be covered in the course:
+Godel's incompleteness theorems on Peano arithmetic.
+Tarski's undefinability of truth theorem.
+Recursion theory: recursive function, the recursion theorem, RE sets.
+Model theory: ultraproducts, compactness, Lowenheim-Skolem theorems.
+Models of Peano Arithmetic.
+We may learn more/other subjects.
+page 2 / 3
+Required Reading:
+none
+Additional Reading Material:
+R. Smullyan, Godel's Incompleteness Theorems
+R. Kaye, Models of Peano Arithmetic
+J.L. Bell and M. Machover, A Course in Mathematical Logic
+J.R. Shoenfield, Mathematical Logic
+H. Enderton, A Mathematical Introduction to Logic","
+Essay / Project / Final Assignment / Home Exam / Referat 50 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %","
+50% of the grade will be based on students presenting solutions to exercises
+during the semester and a final assignment.
+Lecture recordings will be available after each class.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,MATHEMATICAL LOGIC (2)
+67506,B,5,1,Hebrew,"
+Teaching arrangement and method of instruction: * Lecture: asynchronous
+* Tirgul: synchronous","
+Fundamentals of Database Management Systems.","
+See learning outcomes
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand database fundamentals
+Design a database schema
+Theoretically analyze the quality of a database schema
+Formulate queries in both a formal and practical query language
+Analyze query plans
+Determine the safety of parallel transactions","
+Schema design
+Data models
+Query languages
+Design theory
+Query optimization Transaction management
+Recovery - cut from this year's material, due to shortening of semester
+NoSQL - cut from this year's material, due to shortening of semester
+Required Reading:
+None
+Additional Reading Material:
+NA
+page 2 / 3","
+Computerized Exam - At the cluster % 65
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 35 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Databases
+67748,B,3,2,Hebrew,"
+80
+Teaching arrangement and method of instruction: seminar","
+An intro to radar.
+Based on the books by Nadav Levanon.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Basic concepts in radar","
+range
+doppler
+mimo
+sar
+Required Reading:
+Nadav Levanon
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 100 %","
+page 2 / 3
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Introduction to Radar
+67690,B,3,1,Hebrew,"
+90
+Teaching arrangement and method of instruction: PBL: Two projects during the
+semester interlaced with lectures","
+The course will focus on whether any product is bound to deteriorate as you use
+and whether you can produce
+Products capable of improving over time through the use of artificial intelligence
+and Machine Learning.
+The course is aimed at students of computer science and Bezalel joint program .
+Other students interested in
+Enrolling to the course should email the lecturer , Michael Fink fink@cs.huji.ac.il .
+The course will be held at Design and Technology
+Historical building of the leper colony (Beit Hansen)","
+Determining whether an adaptive response capability of the algorithms
+Learning can be used to design interactive products, advancing with the times.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+During the course students will implement two projects focused on Machine
+Learning and AI algorithms in order to provide adaptive capabilities to a product , a
+structure, or an art installation.","
+Week 1-3 Introduction to AI
+Week 4-7 Midterm project
+Week 8-9 Machine learning overview
+page 2 / 3
+Week 10-15 Final project
+Required Reading:
+NA
+Additional Reading Material:
+NA",,"
+NA
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Machine Learning as a Tool for Interactive Products
+67765,A,2,1,Hebrew,"
+80
+Teaching arrangement and method of instruction: In-person","
+This course focuses on the design and analysis of data science algorithms that
+employ causality, properties of privacy, data repair, and fairness.
+In today's world, we are constantly monitored in many aspects of our lives, such as
+social networks, web search engines, and wearable devices.
+The collected data is often analyzed and used to train machine learning models in
+order to deduce patterns of behavior and used for different applications, including
+tailored training recommendations, personalized advertising, etc.
+When such sensitive personal data is used, it is crucial that this data (for example,
+sexual orientation, medical history, credit score) will not be revealed to
+unauthorized parties, that it will be used responsibly without causing harm or
+discrimination of a specific population, and that the conclusions drawn from it be
+substantiated and based on solid analysis foundation.
+Therefore, computer scientists today have to ensure that when they employ such
+data, they have the tools that (1) guarantee that the private information of
+individuals is not revealed during the usage of the data or training process, (2)
+ensure that the decisions they make are sound and well-based, and (3) do not
+cause harm to individuals due to their race, gender and other sensitive properties.
+For the privacy aspect, the course will focus on differential privacy that guarantees
+mathematically rigorous bounds on privacy leakage while offering utility through
+multiple data releases. Differential privacy is used by government organizations and
+corporations like Google, Meta, and Apple to collect and analyze data. Differential
+privacy is also utilized for developing algorithms with provable privacy guarantees
+while learning from data from varied domains, such as medicine, communications,
+and social networks).
+For sound data analysis, we will study Causal Inference which lays the foundation to
+sound and robust policymaking by providing a means to estimate the impact of a
+particular ""intervention"" on the world. Causal analysis is widely used in most
+scientific fields (Economics, Biology, Medicine, etc.) today to infer connections and
+understand the effect of a certain ""treatment"" (e.g., giving a vaccine) on an
+outcome (e.g., hospitalization due to a disease). While the gold standard of causal
+inference is performing randomized controlled experiments, conducting such
+experiments is often impossible due to ethical or cost reasons. Therefore,
+""observational studies"" or causal inference based on observational data is used for
+many practical applications.
+In the fairness module, we will investigate different formulations of fairness in data
+analysis including ones that involve causality and discuss how fairness can be
+incorporated into algorithms. Finally, we will explore data repairing models and
+algorithms for improving data quality.","
+The students will gain theoretical and practical knowledge or causal inference,
+page 2 / 3
+differential privacy, data repair, and will get to know prominent fairness criteria in
+data analysis.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will perform a project related to the topics of the course that includes
+a study of the problem, implementation of their proposed methods, and
+presentation of the results.","
+Differential Privacy, Causal Inference, Data Repair, and Fairness.
+Required Reading:
+1. Judea Pearl, Madelyn Glymour, Nicholas P. Jewell, Causal Inference in Statistics: A
+Primer
+2. Cynthia Dwork and Aaron Roth, The Algorithmic Foundations of Differential
+Privacy
+3. Solon Barocas, Moritz Hardt, Arvind Narayanan, Fairness and Machine Learning:
+Limitations and Opportunities
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 70 %
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 20 %
+Attendance / Participation in Field Excursion 10 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Topics in Responsible Data Science
+67542,B,2,1,Hebrew,"
+93
+Teaching arrangement and method of instruction: Mixture of Power-Point and
+page 2 / 3
+whiteboard writing.","
+Computer vision seeks to interpret the visual world in ways that replicate the
+astonishing capabilities of human perception. The input/output process can be
+succinctly described as inferring the high-level properties of the scene such as
+location and identities of objects, the surfaces that make the scene, the motion of
+the observer and other objects and the actions of the various objects (like people,
+animals). The input is merely a video, i.e., a collection of 2D images of the scene.
+Humans can readily infer a great deal of those properties from a single image. The
+goal of computer vision is to be able to do the same but by a computer algorithm.
+The course will present the fundamental computational models behind scene
+interpretation, motion understanding and object recognition. We will focus on
+specific problems which have witnessed remarkable success including object
+recognition (faces, people), 3D reconstruction, segmentation and scene
+categorization. The student will be exposed to tools from statistical learning and
+image processing while obtaining an understanding of key leading techniques for
+the main problems of computer vision: recognition, reconstruction and
+segmentation.","
+Computer vision seeks to interpret the visual world in ways that replicate the
+astonishing capabilities of human perception. The input/output process can be
+succinctly described as inferring the high-level properties of the scene such as
+location and identities of objects, the surfaces that make the scene, the motion of
+the observer and other objects and the actions of the various objects (like people,
+animals). The input is merely a video, i.e., a collection of 2D images of the scene.
+Humans can readily infer a great deal of those properties from a single image. The
+goal of computer vision is to be able to do the same but by a computer algorithm.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Students will master the theories of reconstruction, and visual recognition. Each of
+the above would be subject to a programming exercise","
+1) geometry (camera + projective + multicamera)
+2) color + shading
+Required Reading:
+NA
+Additional Reading Material:
+NA","
+Essay / Project / Final Assignment / Home Exam / Referat 50 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %","
+Students are expected to know the material from Image Processing
+The course will be mathematical/theoretical
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Computer Vision 3D
+80131,B,7,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Self-study before lectures, review
+and lecture, exercise, review recitation workshop","
+Infinitesimal Calculus in one variable.","
+Introduction to Infinitesimal Calculus of one variable.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Feel acquainted with the formal-deductive structure, being able to write proofs and
+solve problems in mathematical analysis.","
+Real numbers, sequences of real numbers, Limits of sequences, real functions of a
+real variable, limits of real functions, continuity, derivatives.
+Required Reading:
+Materials that are uploaded to the course website, as instructed.
+Additional Reading Material:
+N/A
+page 2 / 3","
+Written / Oral / Practical Exam 95 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 5 %","
+This is the syllabus for the spring semester.
+The teaching method may change in the course of the semester, we may return to
+standard teaching (in-class learning only) or some other combination or format.
+The workshops in course 80031 accompany the course (active recitation).
+Participation in the workshop is not mandatory .
+the course grade consists of:
+5% for completing homework.
+95% exam, into which is incorporated:
+Up to 3% for completing HW beyond 80% of the assignments.
+Up to 5% for participation in active learning workshops.
+but contributes up to 5% ""Magen"" to the exam grade, proportional to the number of
+sessions the student attends.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,INFINITESIMAL CALCULUS (1)
+67534,B,3,2,Hebrew,"
+80
+Teaching arrangement and method of instruction:","
+Modern large-scale applications can utilize thousands of servers to solve
+increasingly large problem-sets. In order to collaborate effectively, processes in
+such applications must use specially designed parallel algorithms. These algorithms
+are common to most high-performance computing (HPC) , such as scientific
+applications; as well as machine learning and AI frameworks. Growing from several
+to tens of thousands of hosts creates unique challenges, such as increased
+imbalance and fault rates.
+This course covers formal and experimental aspects of parallel and distributed
+applications. This includes formal models for analyzing algorithm performance at
+scale, programming models and frameworks commonly used in HPC systems, and
+practical tools to profile and optimize large scale applications. Course assignments
+will combine theoretical exercises and parallel programming. The grade will be
+based on the assignments and a presentation of a research paper in the field.","
+Learning outcomes - On successful completion of this module, students should be
+able to:","
+1. Introduction to parallel and distributed applications.
+2. Formal models for parallel algorithm performance.
+3. Parallel programming models: PGAS, SHMEM and MPI.
+4. Parallel applications: scientific, machine learning and cloud workloads.
+5. CPU: task-based parallelism, multi-threading and OpenMP.
+6. Memory: Memory and caching hierarchy, formal and experimental models.
+7. Networking: Low-latency P2P communication, protocols and topologies.
+8. Storage: Distributed file-systems and Collective file I/O.
+9. Seminar presentations.
+page 2 / 3
+Required Reading:
+None
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 30 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 70 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Parallel and Distributed Applications
+67822,B,4,1,English and Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture","
+The course will describe various common network architectures and tools for
+applying them in different fields of CS","
+Getting to know deep-learning tools and implementing them.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand these tools and being able to apply them in practice.","
+Different layers of current neural networks, RNNs, CNNs, GANs, AEs, Diffusion,
+Attention, classifiers, optimisation, and some theoretical insights as to the
+functional spaces they span.
+Required Reading:
+Will be given in the Moodle
+Additional Reading Material:","
+Written / Oral / Practical Exam 60 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 40 %
+page 2 / 3","
+Prerequisite courses:
+Intro. to Prob. and Stat. (80430), or Into. to Machine Learning (67577)
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Deep Learning
+76921,B,2,2,English,"
+Teaching arrangement and method of instruction: Flipped Classroom","
+Understanding Human Vision from a computational perspective","
+Understanding Human Vision from a computational perspective
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Computational analysis of visual illusions. Implement computer vision algorithms.","
+David Marr's research program. Perception of Motion, Color and Form.
+Psychophysics versus computer algorithms.
+Required Reading:
+none
+Additional Reading Material:","
+Written / Oral / Practical Exam 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %","
+Powered by TCPDF (www.tcpdf.org)
+page 2 / 2",True,Human Vision: A Computational Approach
+67468,Yearly,6,1,Hebrew,"
+90
+Teaching arrangement and method of instruction: Lecture & Practice/Lab
+page 3 / 4","
+""Future Realities"" is a course of the Hebrew University, with support of the
+Jerusalem Development Authority.
+The appearance of new ""reality changing"" technologies, which place us within
+different worlds, modifying the world around us, and enable creation of new and
+familiar realities, is opening unlimited possibilities for applications, as well as raising
+question regarding their influence on humanity and human perception.
+The course deals with these issues which lie in the border of the fields of science
+and technology and art and design, among many others.
+The course will mainly focus on understanding novel aspects of XR (Extended
+Reality) technologies - VR/AR/MR (Virtual Reality/Augmented Reality/Mixed Reality),
+and the Metaverse.
+As necessary, the course will expose the students to complementary topics such as
+Artificial Intelligence and HCI technologies that enable creating a full multi-
+perceptual experience.
+A Unity Workshop will be given s part of the course for Unity VR SDK, AI tools for
+VR/XR development, and other advanced topics.
+The course is guided by Prof. Yair Bartal in collaboration with guest lecturers from
+academia and industry.
+The main goal of the course is the creation of a joint art/design work by
+collaboration in an interdisciplinary group, where each student contributes from
+their own expertise.
+The final projects are planned to be presented in an exhibition. Additionally, the
+best projects of the course will be given opportunities to participate in prestigious
+conferences and exhibitions, and advancement of projects with entrepreneurial
+potential.
+The appearance of new ""reality changing"" technologies, which place us within
+different worlds, modifying the world around us, and enable creation of new and
+familiar realities, is opening unlimited possibilities for applications, as well as raising
+question regarding their influence on humanity and human perception.
+The course deals with these issues which lie in the border of the fields of science
+and technology and art and design.
+page 2 / 4
+The course will mainly focus on understanding novel aspects of XR (Extended
+Reality) technologies - VR/AR/MR (Virtual Reality/Augmented Reality/Mixed Reality),
+and additionally the course will expose the students to complementary topics such
+as Artificial Intelligence and technologies that enable creating a full multi-perceptual
+experience, such as EEG, 3D printing, interactive internet technologies, human-
+machine interfaces, sensors, etc.
+The course is guided by Prof. Yair Bartal in collaboration with guest lecturers from
+academia and industry.
+The main goal of the course is the creation of a joint art/design work by
+collaboration in an interdisciplinary group, where each student contributes from
+their own expertise.
+The final projects are planned to be presented in an exhibition. Additionally, the
+best projects of the course will be given opportunities to participate in prestigious
+conferences and exhibitions.","
+Exposing the students to advanced technologies and their applications through art
+and design, programming in Unity environment, and create high quality multi-
+disciplinary projects.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand various aspects of XR - VR/AR/MR technologies
+Work in an advanced Unity environment
+Create innovative, high-level multi-disciplinary projects in Unity using advanced AI
+tools.","
+Adavanced Spatial Computation - XR - AR, MR, VR:
+Interactive Experience design and Storytelling, Embodiment, Multiuser Network
+Environment, Hybrid Virtual and Real World Experiences, HCI aspects.
+Workshops - Unity
+NPC AI, Cinematics in Unity, advanced AI tools for creative VR/XR.
+Required Reading:
+N/A
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 55 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %
+Personal Guide / Tutor / Team Evaluation 25 %","
+https://futurexrealities.wixsite.com/2019
+The course is especially intended for students with prior knowledge of unity, as well
+as for students with no prior knowledge. Registration is depending on lecturer's
+approval.
+In the second half of the semester, two mini-hackaton events will be held for
+concentrated work on the final projects.
+Submissions in the course will include interim submissions throughout the semester,
+and submission of a concluding project at a later date after the exam period. Exact
+dates will be announced at the beginning of the semester.
+For deepening it is recommended to register also to the course 67879 (lab for
+students in 3rd year and over or grad).
+For further info please contact:
+futureXrealities@gmail.com
+Powered by TCPDF (www.tcpdf.org)
+page 4 / 4",True,Future Xreaities - VR/XR - New Technologies and Design for the Metaverse Age
+67315,B,4,1,Hebrew,"
+modest Magen for attending lectures and TAs
+Teaching arrangement and method of instruction: Frontal lectures, TAs,
+programming lab and programming assignments.","
+The course provides a thorough introduction to the C/C++ programming
+languages.","
+Familiarity with the C programming language syntax, and better understanding of
+how programming language and hardware interact.
+Understanding the basics of C++ classes and libraries, introduction to object
+oriented programming.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Read and write programs in C/C++ languages.
+Understand memory management and pointers.
+Apply generic programming in C.
+Design readable, extendible and optimal programs.","
+Part 1 - C:
+-----------------
+The structure of a C Program
+Built-in data types and enumerators
+Variables types (local, static, global)
+Logical and arithmetic expressions
+Bitwise operations
+C standard library
+Standard and File IO
+page 2 / 4
+Control-flow statements
+Functions
+Pointers
+Static and dynamic memory understanding and management
+Arrays
+Structs, unions and
+Strings
+Error handling
+The C preprocessor (macros, directives)
+Program organization
+Multiple files compilation and linkage (static, extern)
+Make utility and building a makefile
+Command-line arguments
+Generic programming in C
+Function pointers
+Code optimization
+Interface vs. implementation
+Part 2 - C++:
+-----------------
+Classes, member variables and functions (methods), static, constructors and
+destructors, const methods and objects
+References
+Functions and operators overloading
+Static and dynamic memory understanding and management
+Nested classes and Namespaces
+Exceptions handling
+Templates functions and classes
+Principles of generic programming
+Generic iterators
+Templates specialization
+Standard template library (STL)
+Inheritance
+Virtual methods and polymorphism
+Encapsulation, abstract classes and interfaces, multiple inheritance
+Smart pointers
+Required Reading:
+-
+Additional Reading Material:
+The C Programming Language
+Book by Brian Kernighan and Dennis Ritchie
+page 3 / 4
+The C++ Programming Language
+Book by Bjarne Stroustrup","
+Written / Oral / Practical Exam 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %","
+Exams:
+There will be a single exam in both C and C++. A mid-term C quiz will take place in
+the middle of the semester (Magen - it can only improve the final grade).
+A modest attendance bonus (Magen) can account for up to ~5% of the final grade
+(Magen
+TAs:
+This course has two hours of tirgul in small groups. The first hour is frontal and the
+second hour is a programming lab. Students must attend the tirgul group they are
+registered to.
+Powered by TCPDF (www.tcpdf.org)
+page 4 / 4",True,C/C++ for Practical Algorithmics
+67519,A,3,2,English and Hebrew,"
+Required full attendance
+Teaching arrangement and method of instruction:","
+The course will discuss advances topics in the resilience and availability in
+distributed computing.
+Topics will include: Models of computation in distributed computing. Consensus,
+Byzantine Agreement, State Machine Replication, Blockchain technologies. Lower
+bounds on resilience and availability in distributed computing. Using cryptography
+for distributed computing, zero knowledge proofs, SNARKS. Basics of MPC, secure
+multi party computation.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand the basic models of computation in distributed computing. Understand
+the basic upper and lower bounds in resilience and availability.
+Understand the basics of blockchain technologies.","
+1. Models for distributed computing
+2. Consensus (Paxos)
+3. Byzantine Consensus (PBFT, HotStuff)
+4. Lower bounds 1
+5 Lower bounds 2
+6. Nakamoto Consensus
+7. Lower bounds 3
+8. Consensus in Asynchronous models
+9. Scalable consensus (Algorand)
+10. Applied Cryptography for distributed computing (signatures and anonymity)
+page 2 / 3
+11. Applied Cryptography for distributed computing (arguments and zero
+knowledge)
+12. State Machine Replication
+13. Blockchain technologies
+Required Reading:
+Distributed Algorithms, Nancy Lynch.
+Distributed Computing, Hagit Attiya and Jennifer Welch
+decentralized thoughts, blog posts
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 25 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 75 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Reliability of Distributed Systems
+67109,B,4,1,Hebrew,"
+100
+page 2 / 3
+Teaching arrangement and method of instruction: Frontal lectures + exercises","
+This course teaches common data structures, such as tree, graphs, and others.
+The course deals with describing data types, and applying them to efficiently solve
+various problems.
+This course is given in parallel to course 67125 (Introduction to Object Oriented
+Programming), where students will apply the concepts taught here using the Java
+programming language. Still, this course can be taken without 67125, as a stand-
+alone course.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Learn and understand in-depth some basic algorithms and data structures in
+Computer Science:
+sorting, graph search, coding schemes, trees, graphs, arrays, heaps.
+Analyze existing algorithms and data structures.
+Develop new algorithms and data structures
+Understand the complexity of computational problems","
+1. Sorting: insertion-sort, merge-sort and quick-sort. Lower bound for comparison
+sorting. 2. Asymptotic analysis of running time 3. Recurrence relations, and the
+divide and conquer paradigm 4. Dynamic data structures: 5. Heaps: implementation
+with an array. Heapsort algorithm 6. Binary Search Trees: AVL trees 7. Hash tables
+8. Graph algorithms: breadth first search (BFS), minimum spanning tree (MST)
+Required Reading:
+Introduction to Algorithms, Second Edition. Thomas H. Cormen, Charles E.
+Leiserson, Ronald L. Rivest.
+Additional Reading Material:
+NA","
+Written / Oral / Practical Exam 85 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %","
+NA
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Data Structures
+67607,A,3,1,Hebrew,"
+80
+Teaching arrangement and method of instruction: frontal lectures, practical
+assignments","
+In this course we will go over fundamental areas of cyber security, with focus on
+endpoints and network - taking over remote machines, SQL injection and XSS.
+Additionally we will survey cutting edge attack techniques in various areas such as
+the Internet, attacks on protocols e.g. DNS, HTTP, tracking techniques, and
+additional topics as time permits.","
+Familiarity with basic and advanced cyber security topics – systems and networks.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Familiarity with basic cyber security topics. Ability to describe the research front
+on network and web security.","
+A short introduction to low level programming and a bit of assembler
+Remote code execution (buffer overflow, ROP, etc.) and defenses
+A short introduction to networks and TCP/IP
+Attacks on DNS and defenses
+Attacks on HTTP and cache/proxy servers
+Web application attacks (SQL injection, etc.)
+Client side attacks (XSS, etc.) and defenses
+Web based tracking
+Other topics as time permits.
+Required Reading:
+N/A
+Additional Reading Material:
+page 2 / 3
+The presentations will contain links to papers for further reading","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+There will be 4-6 home assignments (exercises), which will constitute the final
+grade in the course. They are to be prepared and submitted in pairs. The
+assignments are practical (code) and will be graded according to the code
+functionality, compilation, documentation, etc., as well as a personal interview
+which will go over the solution. All assignments are mandatory.
+Every class is 3 academic hours. The first two hours are dedicated for teaching the
+course materials. The third (last) hour is dedicated to matters concerning the
+assignments, and will be held (or not) at the sole consideration of the teacher.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introdution and Topics in Cyber Security
+80446,B,4,1,Hebrew,"
+Teaching arrangement and method of instruction: Lectures, exercises","
+In Algebraic Structures (I) you learned about groups as algebraic structures,
+as well as basic notions about rings. In the second semester we will mainly study
+the theory of fields, with the central topic being the Galois theory of finite
+extensions of fields.
+We will start with generalizing the prime decomposition theorem
+of arithmetic to other rings, notably rings of polynomials. We will
+study further principal rings, and finitely generated modules over them. After that
+we will proceed to Galois theory, studying field extensions via their groups of
+automorphisms. As application, we will
+see the solution of ancient problems on solutions by radicals and construction by
+ruler and compass, and hopefully develop a feeling for the modern use of
+automorphism
+groups. Additional topics, including positive characteristic and applications to
+arithmetic, if time permits. The material is subject to change based on the course of
+learning in this class.","
+Understanding the ideas above in a mathematically rigorous manner.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Fields and Galois theory","
+*Field extensions - algebraic and transcendental extensions. Degree of the
+extension and roots of polynomials.
+*Constructions with a ruler and a Compass.
+*Normal and separable extensions, splitting fields.
+*The algebraic closure and the degree of transcendence.
+*The Galois theory of finite extensions. Correspondence between subgroups and
+subfields.
+page 2 / 3
+*Cyclic and cyclotomic extensions.
+*Solving equations by roots.
+*Finite fields.
+Required Reading:
+Lecture notes will be available on moodle
+Additional Reading Material:
+The book ""Algebraic Structures"" by De-Shalit, Lubotzky and Puder
+Jacobson, Basic Algebra I
+Dummit&Foote, Abstract Algebra","
+Written / Oral / Practical Exam 90 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+Other or additional topics may be studied.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,ALGEBRAIC STRUCTURES (2)
+67398,A,2,1,Hebrew,"
+Attendance is not mandatory, except for guest lectures (1-3), where attendance is
+mandatory
+Teaching arrangement and method of instruction: Lectures that will be
+accompanied by reading materials and classroom discussion","
+The integration of the computer into modern society is causing unpredictable
+technological and social changes.
+The dominance of the Internet in the commercial and social life has raised new
+issues. Questions like jurisdiction, anonymity, contract making, infringement,
+privacy, tort laws, and many others. Every day, courts around the world deal with
+these innovative questions, and the solutions are different, frequently changing,
+and contradicting.
+In the not-so-distant future, we will probably have to discuss questions that today
+appear to be science fiction, but they already have lively legal discourse, such as
+civil rights for robots, the legal status of supercomputers, the law of autonomic cars,
+and more.
+Even experienced jurists feel unsecure in cyberspace, and certainly those who are
+not jurists. The current lack of clarity can cause computer experts to act wrongly.
+Some examples are given:
+- A computer expert wishes to work with a data storage company. However, he
+wants to examine the security measures of the company's sites by using several
+attack / test programs. Is he allowed to do so? Should he get permission from
+someone? Is it legal to maintain harming software that can be used for these tests?
+- A software developer managed to develop a cheap encryption application that can
+help encrypt documents/messages. Is it permissible for him to market this via the
+Internet to everyone? Does he need license for that? Does it depend on the
+encryption level and/or other factors?
+- An academic researcher seeks to learn about ransom scams. He decided to turn to
+the dark web to purchase ransom software, find out prices, their functionality,
+bargain for the price, check them before buying, and so on. Are these actions
+permitted? Or will it considered illegal such as buying drugs from criminals?
+These are just few examples. The purpose of the course is to provide a basic
+guidance for computer science students about basic legal situations, the actions
+they must be careful from, and the ways to find out what is permitted and what is
+forbidden.","
+To give a brief legal background that can clarify to computer science' students
+page 2 / 5
+what is permissible and what is forbidden, and what are the legal problems they
+may encounter in the future.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+To learn basic concepts in law that can be relevant for computer experts","
+Topic list:
+1. Introduction to Law
+A brief introduction to law will be necessary. We will briefly describe the main legal
+systems (continental and accepted), the roots of Israeli law, the methods of
+legislation, and some essential basic terms in criminal law.
+1. Jurisdiction and choice of law
+Penal law, as a rule, applies to behavior that occurs within the borders of the state.
+What are the boundaries of the Internet? Can one country try to regulate the
+Internet? What is the law when an operation is prohibited in one country and
+permitted in another? What law is relevant for the Israeli software developer? What
+are the provisions of the Israeli law? And which international treaties if any are
+applicable?
+3. Israeli Computers Law and its limitations
+The Israeli Computers Law was enacted in 1995 after ten years of preparation.
+Though, the Internet does not appear in it. However, it is the most relevant law for
+computer offenses and we will review it.
+4. Regulation and standardization of cyber protection
+Who is an 'expert' for network protection? What measures can he take? Who is
+allowed to export means of encryption/decryption? Is pro-active protection
+permitted? And how would we define the thin line between defense and attack?
+In Israel there is another problem of exporting encryption/decryption devices that
+can be considered as 'weapons' and therefore have special regulation.
+page 3 / 5
+5. Metaphors in cyber law - and the implications for legislation
+Jurists do not claim to understand technology. Therefore, cyber phenomena are
+often explained by relying on existing laws in the physical world (e.g., an 'internet
+site' is compared to a home, and taking control of a site is considered a 'burglary').
+This reliance distorts legislation and verdicts. Examples for that will be described.
+6. Computer intrusion
+What is the offense of 'entering' a computer? Is it a technological or legal offense? Is
+it possible to talk about connecting to a computer as an 'intrusion'? How it is
+interpreted in Israel and around the world?
+7. The laws of various types of malware
+What are the legal definitions of computer viruses, Trojans, DDoS, and so on? Is it
+permitted to develop such malware? What the law says in the world and in Israel?
+8. What is the status of personal information after death?) Digital estate (
+Everyone has today accounts on social networks, email accounts, shopping sites
+accounts, and more (Facebook, Gmail, and Amazon are the best-known ones.) What
+is the legal status of these accounts after death? Are they part of the estate that
+goes to his family? Heirs? What are the laws that govern it in Israel and around the
+world?
+9. Privacy and databases
+The concept of privacy is complex and apparently varies from society to society and
+from period to period. How do we apply privacy laws in the Internet age? Are the
+same rules enforced on the 'big' players of the net? (Google, Facebook, Amazon).
+How will the new European Privacy Regulations (GDPR) affect Israel? And how will
+the new Israeli data security regulations affect the Israelis?
+10. The Tallinn Guide and the Laws of War in Cyberspace
+There is no doubt that any future war will include cyberspace's war. What is allowed
+and what is not allowed in the cyber war? Is a cyber-attack considering an act of
+war that justifies air strike? Is the Tallinn Guide written for this purpose
+implemented in practice? What is Israel's place in cyber warfare?
+11. Intellectual property: protection and infringement
+What is intellectual property? Is there intellectual property protection for software
+and hardware? How can a developer protect his work? And are the laws compatible
+with today's technological reality? Emphasis will be placed on the criminal aspects
+of intellectual property.
+12. Legal questions of Bitcoin and virtual money
+Is Bitcoin a currency or commodity? Is it legal to use in Israel? Are its users
+committing an offense? Should Bitcoin holder pay income tax? Each of the answers
+has its own legal ramifications, some of which are even criminal.
+page 4 / 5
+13. Legal questions of a car without a driver
+What are the Autonomous Car and the Connected Car? Who will be responsible for
+road accidents? Who is responsible on the software integrity? What regulation is
+already in place in Israel and abroad?
+14. A recent and final ruling
+Examples will be presented of real and up-to-date court cases in which courts in
+Israel and abroad discussed cyber law in 2017 and their implications for companies
+and computer experts.
+Required Reading:
+Articles and verdicts that will be accessible on the lecturer's website
+Additional Reading Material:
+NON","
+Written / Oral / Practical Exam 100 %","
+Powered by TCPDF (www.tcpdf.org)
+page 5 / 5",True,Cyber Law
+80445,B,6,1,Hebrew,"
+Teaching arrangement and method of instruction: Lecture + exercise","
+Introduction to basic notions in Algebra, especially groups and rings.","
+Same as in learning outcomes.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Basic group theory and ring theory.","
+Group Theory: Groups, homomorphisms, cosets, Lagrange's theorem. Normal
+subgroups and quotient groups. The isomorphism theorems. Groups acting on sets,
+orbits and stabilizers. Permutation groups, simplicity of A_n. p-groups, Sylow
+theorems. Normal and composition series. Solvable and nilpotent groups.
+Rings: Rings, ideals, quotient rings, homomorphisms.
+Commutative rings: Domains and fields of fractions, prime and maximal ideals.
+Polynomials. Irreducibility criteria. Finite fields.
+Additional topics may be included.
+Required Reading:
+Recommended reading: ""Algebraic Structures"" by Puder, Lubotzky and de Shalit.
+Additional Reading Material:
+- Basic Algebra, Dummit & Foote
+page 2 / 3
+- Topics in Algebra, Herstein
+- An Introduction to the Theory of Groups, Rotman","
+Written / Oral / Practical Exam 85 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %","
+Other or additional topics may be studied!
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,ALGEBRAIC STRUCTURES (1)
+67743,B,3,2,English and Hebrew,"
+70
+Teaching arrangement and method of instruction:","
+This course will cover advanced algorithms for solving Linear Programming, from
+the Simplex method and Ellipsoid to Interior-Point Methods (IPMs), Self-Concordant
+Barrier functions, and Energy-based analysis of IPMs.
+In the second part of the course we will explore fast approximate LP solvers using
+variants of the Multiplicative-Weight Updates method (MwU), including the Frank-
+Wolfe algorithm, Clarkson’s algorithm, MaxFlow (CKMST) and properties of the
+Energy Potential function.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Research project + Seminar-style presentation.","
+•LP Rounding + Applications
+•Convex Duality and the
+Frenchel Dual.
+• The Simplex & Ellipsoid
+algorithms.
+• (Quasi-)Newton Methods &
+convergence for SC
+functions.
+• Interior-Point Methods
+• Energy-based potential
+Analysis (Perturbing the
+central path)
+• The Multiplicative Weight Updates Method (PST/Clarkson/Frank-Wolfe)
+• (Time permitting:) Acceleration via Linear Coupling
+page 2 / 3
+Required Reading:
+Convex Optimization,
+S. Boyd
+Additional Reading Material:
+Yin-Tat Lee’s course “Optimization and Geometry” in UW","
+Essay / Project / Final Assignment / Home Exam / Referat 70 %
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 30 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Advanced Linear Programming
+80737,B,3,1,Hebrew,"
+Teaching arrangement and method of instruction: Lectures and exercises.","
+A first course in stochastic modeling and Markov chains. Introducing and
+analysing, absorption probability, stationary distribution, mixing times, branching
+processes and continuous time Markov chains.","
+Granting basic understanding of stochastic processes. Introducing the notion of
+coupling. Providing tools for dealing with dependent random variables.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The student will be able to: Define a Markov chain; recognize a Markov chain;
+perform first-step-analysis, compute expected absorption time probability & number
+of visits per site; Compute stationary distributions; compute mixing time; use
+coupling arguments; analyze continuous time Markov chains.","
+Infinite sequences of events.
+Sequences of independent events and Markov chains
+Communication, transience and recurrence
+First step analysis - absorption analysis, expected # of visits, time to absorb.
+Periodicity
+Stationary distribution
+coupling
+Mixing times and rates
+CTMC
+branching processes
+and advanced topic. Other topics may be included.
+Required Reading:
+None.
+page 2 / 3
+Additional Reading Material:
+A first couse in stochastic modeling (Karlin & Pinski)
+Markov chains (Peres, Levin, Wilmer).","
+Written / Oral / Practical Exam 100 %","
+Weekly exercises will be used for computing shielding grade in the examination.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Stochastic Processes
+67613,B,5,2,English and Hebrew,"
+100
+Teaching arrangement and method of instruction: Lectures and labs","
+Network-bound applications such as algo-trading, artificial intelligence, live video
+streams and supercomputing, require specialized mechanisms in the operating
+system as well as the application itself. This course deals with the unique
+characteristics of high-performance (low-latency and high-bandwidth)
+communication and smart network devices, supporting offload from the CPU to the
+NICs and switches. The course will present and practice the fundamentals of user
+memory management, message coordination protocols and congestion avoidance
+algorithms, as well as teach how to avoid common communication bottlenecks,
+maximize network performance and achieve maximal utilization of the underlying
+physical network.","
+The course will present and exercise principles and methods for high-performance
+communication and the efficient use of network resources.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+See course aims","
+1. Network Benchmarking: latency, bandwidth and throughput.
+2. Berkeley Sockets
+3. OS adjustments for high rate of communication
+4. Infiniband standard and Verbs API
+5. Memory management, registration and ODP
+6. Infiniband operations: Sends, RDMA and atomic operations
+7. Coordination protocols: Eager vs. Rendezvous
+8. Advanced offload capabilities: CoreDirect, PeerDirect & GPU-Direct
+9. Algorithms for detecting and handling congestion
+10. QoS in IB & RoCE
+11. Network patterns for scalability.
+12. Distributed AI training techniques and the requirements from the interconnect.
+page 2 / 3
+Required Reading:
+N/A
+Additional Reading Material:
+1) InfiniBand Network Architecture, Tom Shanley
+2) Attaining High Performance Communications: A Vertical Approach, Ada
+Gavrilovska","
+Active Participation / Team Assignment 10 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 90 %","
+Grades are based on programming exercises, and one final programming project.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Workshop In Communication Networks
+76915,A,4,2,English,"
+0
+Teaching arrangement and method of instruction: Lectures and exercises","
+The course will discuss in depth formal approaches for understanding how neurons
+in the brain represent and process information. The course will also cover
+theoretical approaches to decoding of neural activity, either in the brain or in
+analysis of neural recordings, and of characterization of the neural code.
+Specifically, we will cover:
+1. Statistical decision theory - Bayesian approaches and Hypothesis testing, Fisher
+Information and the Cramer Rao inequality.
+2. Neural population coding.
+3. Characterizing the neural code: NLP models, GLM, Expectation Maximization, and
+dimensionality reduction.
+4. Theories of neural coding. Information theory and the efficient coding hypothesis.
+Single neurons and multidimensional input-output transformations, Independent
+Component Analysis, and predictive coding.
+5. Spatial representation in the brain as a model system.","
+The course will provide formal tools for understanding and characterizing neural
+representations of information. Within this context, the course will also introduce
+various approaches for statistical inference and characterization of multi-
+dimensional data.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Analyze the structure of neural codes, in single neuron and population settings,
+and analyze how noise limits the fidelity of neural coding.","
+Weeks 1-4: Neural decoding: Introduction to statistical decision and estimation
+page 2 / 3
+theory: Bayesian approaches, Fisher information, and the Cramer Rao bound.
+Neural population codes. Correlated noise. Markov processes.
+Weeks 5-7: Characterizing the neural code. LNP models, GLM models, the EM
+algorithm, deep networks fitted to neural response. Dimensionality reduction: PCA
+and linear discriminate analysis, nonlinear dimensionality reduction, topological
+methods.
+Weeks 8-12: Principles of neural coding. The efficient coding hypothesis,
+introduction to information theory, single units and the oja rule, information
+maximization in multidimensional transformations, the retina as a model system,
+ICA and sparse coding, predictive coding.
+Week13: Spatial coding in the brain: low dimensional representations, principles of
+coding and decoding in place cells and grid cells.
+Required Reading:
+-
+Additional Reading Material:
+1. The Elements of Statistical Learning, by T. Hastie, R. Tibshirani, and J. H.
+Friedman
+2. Analysis of Neural Data, by E. Kass, U. T. Eden, and E. N. Brown
+3. Probability and Statistics, by M. DeGroot
+4. Elements of Information Theory, by T. M. Cover and J. A. Thomas
+5. Theoretical Neuroscience, Abbott and Dayan
+6. Topological data analysis with applications by
+7. Carlsson and M. Vejdemo-Johansson","
+Written Exam % 85
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %","
+-
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Information and Coding in the Brain
+80320,B,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture + exercise","
+The course will be concerned with the general theory of ordinary differential
+equations (existence, uniqueness, domain of definition, dependence on initial
+conditions, linear equations), with first order partial differential equations and with
+the prototypes of partial differential equations of second order.
+More topics will be discussed as time allows.","
+Same as in learning outcomes.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Ability to prove and apply the theorems presented in the course.
+Ability to apply correctly the mathematical methodology in the context of the
+course.
+Acquiring the fundamentals as well as basic familiarity with the field which will
+assist in the understanding of advanced subjects.
+Ability to understand and explain the subjects taught in the course.","
+Solvable differential equations of the first order. Existence and uniqueness
+theorems. Estimation of maximal domain definition. Dependence in initial
+conditions. Systems of differential equations and high order equations. Systems of
+linear ordinary differential equations of the first order and linear equations of high
+order. Stability and the stable manifold theorem.
+Sturm-Liouville systems.
+The method of characteristics, Laplace equation, the heat equation and the wave
+equation. Other or additional topics may be studied.
+page 2 / 3
+Required Reading:
+none
+Additional Reading Material:
+1) Ordinary differential equations - Lecture notes by Simon Brendle.
+2) Ordinary differential equation and dynamical systems - Gerald Teschl.
+3) Partial differential equations - Lawrence Evans.
+4) Partial differential equations - Andras Vasy.
+5) Elliptic partial differential equations of second order - Gilbarg and Trudinger
+Additional books:
+2007 (( פישלוב, א. פרחי, משוואות דיפרנציאליות רגילות, תיאוריה ותרגילים, )בק5
+((פראנק איירס, משוואות דיפרנציאליות, סידרת שאום )תרגום מאנגלית6
+"" ""מבוא למשוואות דיפרנציאליות1,2,3,4 (, החוברת של האוניברסיטה הפתוחה, כרכים7","
+Written / Oral / Practical Exam 90 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+Other or additional topics may be studied.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,DIFFERENTIAL EQUATIONS
+67531,B,2,2,Hebrew,"
+80
+Teaching arrangement and method of instruction: Lectures and home assignments.","
+This advanced course introduces basic paradigms and principles of cryptography,
+with an empha- size on the scientific nature of modern cryptography. Students will
+be exposed to a variety of cryptographic tools and systems, focusing on public-key
+settings (such as zero knowledge systems, secure computation protocols, advanced
+encryption schemes, and more), learn how to reason about their security, and how
+to apply this knowledge to various real-world applications.","
+See course description.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+See course description.","
+Zero-knowledge proofs.
+Secure two/multi-party computation.
+Advanced encryption schemes (homomorphic, attribute-based, and more)
+Additional topics may be included as time permits.
+Required Reading:
+Required reading material will be provided as the course progresses.
+Additional Reading Material:
+Additional reading material will be provided as the course progresses.
+page 2 / 3","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Cryptography
+67508,A,2,2,English,"
+80
+Teaching arrangement and method of instruction:","
+How should we define privacy? What are the tradeoffs between useful computation
+on large datasets and the privacy of those from whom the data are derived? This
+course will take a mathematically rigorous approach to addressing these and other
+questions at the foundations of research in data privacy. We will draw connections
+with a wide variety of topics, including economics, statistics, information theory,
+game theory, probability, learning theory, geometry, and approximation
+algorithms.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Students will be familiar with and able to apply formal definitions of privacy.
+Students will understand the main mathematical tools used in the study of
+differential privacy.
+Students will be able to read and understand current research in the area.","
+differential privacy definition, sensitivity, Laplace mechanism, exponential
+mechanism, sparse vector technique, alternate privacy notions, small database
+mechanism, lower bounds, the multiplicative weights mechanism, advanced
+composition, adaptivity, amplification
+Required Reading:
+Free pdf textbook.
+""The Algorithmic Foundations of Differential Privacy"" by Dwork and Roth
+page 2 / 3
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 25 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 70 %
+Attendance / Participation in Field Excursion 5 %","
+Prerequisites: probability, algorithms, computability
+Students are strongly encouraged to also enroll in 67518, a complementary course
+that uses applied techniques to explore the same topics.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Foundations of Data Privacy
+52935,B,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture, TA sessions","
+The course will cover the framework of probabilistic graphical models, a core
+machine learning paradigm for making predictions in uncertain environments. In the
+last part of the course (~4 weeks) we will transition from prediction to action
+models and present the fundamentals of Reinforcement Learning.","
+To develop the probabilistic graphical model representation, to present algorithms
+for inference and learning using these models, to demonstrate the applicability of
+these model for real problems; Present the fundamentals of Reinforcement Learning
+with and without explicit modeling of the underlying probabilistic model.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Prove basic claim in the field of probabilistic graphical models and reinforcement
+learning, adapt tools to new scenarios, demonstrate understanding of learned
+algorithms","
+The probabilistic graphical representation: Bayesian and Markov networks,
+algorithms for example inference, approximate inference using propagation based,
+variational and sampling algorithms, parameter and structure learning.
+Reinforcement learning: Markov decision processes, value iteration, policy iteration,
+q-learning.
+Required Reading:
+None
+Additional Reading Material:
+Probabilistic Graphical Models: Principles and Techniques by Daphne Koller and Nir
+Friedman
+page 2 / 3
+Reinforcement Learning: An Introduction by Richard Sutton and Andrew Burton","
+Written / Oral / Practical Exam 50 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %","
+The average of the best n-1 of n programming exercises and m-1 of m theoretical
+exercises will account for 50% of the grade, while the final exam will account for the
+other 50%.
+To pass the course, a passing grade is needed both in the exam and in the
+exercises.
+The course is primarily aimed at graduate students and it is recommend not to take
+it before the third year if taken as part of an undergraduate degree.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Probabilistic Methods in Artifical Intelligence
+67749,B,3,2,Hebrew,"
+60%
+Teaching arrangement and method of instruction: Frontal","
+Basic class in quantum information theory","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand the postulates of quantum theory and their relation with data storage,
+transmission and security.
+Analyze basic scrnarios.","
+Introduction to quantum theory
+Quantum information measures
+Typicality and compression
+Quantum communications
+Quantum key distribution
+Required Reading:
+Lecture notes will be published during the semester
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 40 %
+page 2 / 3
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 60 %","
+Required background: 67651 elements of information theory, or by special
+approval.
+Also requires knowledge in linear algebra (80135 or 80154) and probability (80430)
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Quantum Information Theory
+67829,A,4,1,Hebrew,"
+2 points for attendance
+Teaching arrangement and method of instruction: Frontal Lectures.","
+Introduction to digital image processing: description of the imaging process, and
+learning basic concepts and operations.","
+To understand the capabilities of digital image processing, and enable students to
+develop and write basic software.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Students will be able to read image processing textbooks and papers, and
+implement basic algorithms. Also, design algorithms to solve many image
+processing problems.","
+Image capture and digitization; basics of imaging geometry; the Histogram; image
+enhancement and restoration; Convolutions and Fourier Transform; Intro to Sounds;
+Geometrical transformations and warping; Multiresolution pyramids; Image
+compression; Image alignment; panoramic stitching; Robust methods; morphology
+of binary images; neural network methods for image enhancement
+Required Reading:
+NA
+Additional Reading Material:
+http://homepages.inf.ed.ac.uk/rbf/CVonline/
+Lectures by Shree Nayar - https://fpcv.cs.columbia.edu/
+Short Videos by Steve Seitz - Links in the following page:
+https://g5m.cs.washington.edu/
+page 2 / 3","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 23 %
+Mid-terms exams 75 %
+Attendance / Participation in Field Excursion 2 %","
+The prerequisite of ""Algorithm"" can be taken in parallel.
+Assignments include substantial programming of image processing tasks.
+Programming will be in Python and its numerical libraries. Assignments will
+contribute 23% to the final grade. A passing grade in the assignment is needed for
+passing the course.
+In order to complete the deep learning exercise, students will need a subscription to
+Colab Pro at a cost of $10/month (Price for September 2024). Needy students could
+apply for financial assistance.
+3 short quizzes of 1 hour each will be given during the semester instead of a final
+exam. Each of these quizzes will contribute 25% of final grade, and MOED BET will
+not be given for quizzes.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Image Processing
+67524,B,2,1,Hebrew,"
+Teaching arrangement and method of instruction: guided project","
+Project and tutorial project with faculty researchers.","
+Familiarity and experience with relevant research subject in computer science.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Reading academic research papers, integration, learning.","
+Theory of Computer Science, Natural language processing, Computational Biology
+and Artificial Intelligence
+Required Reading:
+NA
+Additional Reading Material:
+NA","
+Essay / Project / Final Assignment / Home Exam / Referat 100 %","
+Powered by TCPDF (www.tcpdf.org)
+page 2 / 2",True,Tutorial Work
+67629,A,4,1,Hebrew,"
+see hebrew
+Teaching arrangement and method of instruction: see hebrew","
+see hebrew","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+see hebrew","
+see hebrew
+Required Reading:
+see hebrew
+Additional Reading Material:
+see hebrew",,"
+Powered by TCPDF (www.tcpdf.org)
+page 2 / 2",False,Game Development Jam
+67619,B,2,2,English and Hebrew,"
+100
+Teaching arrangement and method of instruction: Seminar: listen to guest lectures,
+read and present papers","
+During the semester, researchers will present new results on varying topics related
+to the theory of machine learning. The two last meetings will be dedicated to
+student presentations of newly published papers in this field.","
+Familiarize the students with the state of the art results in machine learning theory
+and teach them how to read and present a paper.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The ability to read and present current research papers in the theory of machine
+learning.","
+NA
+Required Reading:
+NA
+Additional Reading Material:
+NA","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 100 %
+page 2 / 3","
+The course is intended for graduate students and is open to third-year B.A. on the
+basis of available space.
+The registration for the course is only via the form that appears in the Shnaton.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Advanced Topics in Machine Learning 2
+67879,B,5,2,English and Hebrew,"
+90
+Teaching arrangement and method of instruction: Lab","
+TBD","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+To be defined in coordination with the professor in charge","
+Self work and advising meetings
+Required Reading:
+N/A
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 100 %","
+For M.Sc.and Ph.D students, and B.Sc students in their 3rd or later year who are
+interested in the subject.
+For B.Sc. students in their 3rd or later year it is recommended to register
+page 2 / 3
+together/after course 67499 (with professor's approval)
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Lab in Future Realities – Intelligent Technologies & Science for Innovative Art & Design
+80430,B,6,1,Hebrew,"
+page 2 / 3
+Teaching arrangement and method of instruction:","
+This course is an introduction to the mathematical theory of probability, which is
+the foundation for the description and analysis of systems with randomness. In
+addition the course teaches a few basic lessons in Bayesian statistics and forms an
+introduction to a first course in statistics.","
+The student will obtain probabilistic thinking. The student will obtain the capacity
+to model simple probabilistic systems. The student will be able to tell probability
+from statistics. The student will be able to compute elementary probabilistic bounds
+based on moment and MGF estimates.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Construct discrete sample spaces
+Compute probabilities in discrete models and apply Bayes's theorem
+Use independence in problem solving
+Compute expectation, variance and co-variance of discrete and continuous random
+variables
+Compute the distribution of a sum of independent random variables
+Compute density and distribution of random variables
+Translate between properties of a random variable and its distribution function
+Use linearity of expectation in problem solving
+Distinguish between different modes of convergence
+Prove the weak law of large numbers
+Understand and use the central limit theorem
+Construct optimal tests for simple hypotheses
+Use Maximal likelihood estimate
+Find Linear regression between two variables","
+Basic concepts of probability theory: sample spaces, conditional probability,
+dependence and independence, discrete random variables, expectation and
+variance, continuous random variables, modes of convergence.
+Fundamental results: Bayes' theorem, Markov and Chebychev's inequalities, the
+weak law of large numbers and the central limit theorem .
+Basic concepts in statistics: simple hypothesis testing, estimation, Analysis of
+variance, Regression analysis.
+Other or additional topics may be studied.
+Required Reading:
+None.
+Additional Reading Material:
+Lecture notes","
+Written / Oral / Practical Exam 90 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+In case it will not be possible to conduct the exam on campus, it will be online
+instead.
+Other or additional topics may be studied.
+There may be small changes between courses depending on the semester in which
+the course is taught.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Probability and Statistics
+67678,B,3,1,Hebrew,"
+Teaching arrangement and method of instruction:","
+Introductory class in optimal control, reinforcement learning
+and Markov decision processes (MDPs).
+The first part focuses on linear models. The second part deals with Reinforcement
+learning
+and MDPs with a focus on
+algorithms and their
+implementation.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+- Explain the principles in modelling control and estimation settings as a state-
+space models.
+-Solve linear problems in control/estimation with quadratic loss.
+- Model sequential problems as a Markov decision process.
+- Implement algorithms for MDPs and reinforcement learning.","
+Background: The role of feedback in control, open- vs. closed-loops, examples of
+control systems, the state-space model (observability/controllability).
+- Linear control and estimation for vector systems: Linear quadratic regulator (LQR),
+LQG and Kalman filtering: 1. Solutions via a dynamic programming principle in the
+finite-horizon regime. 2. The infinite-horizon problem via Riccati equations.
+- Markov decision processes: the model, examples, policies and objective
+(discounted rewards/risk-sensitive/ average reward).
+- Value function, the Bellman operator and the Bellman equation.
+- Value iteration, policy iteration and their convergence.
+- Algorithms for reinforcement learning: tabular, Monte Carlo, Temporal difference,
+Q-learning, actor-critic methods.
+page 2 / 3
+Required Reading:
+-
+Additional Reading Material:
+1. Bertsekas, Dynamic
+Programming and
+Optimal Control, vol.
+1, Athena Scientific,
+4th edition, 2017
+2. Sutton, Richard S.,
+and Andrew G.
+Barto. Reinforcement
+learning: An
+introduction. MIT
+press, 2018.","
+Essay / Project / Final Assignment / Home Exam / Referat 45 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %
+Mid-terms exams 45 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Control with Learning
+67515,B,3,2,English and Hebrew,"
+85
+Teaching arrangement and method of instruction:","
+We will cover protocols
+and systems that provide
+privacy to their users. We will cover different notions for privacy, and the
+mechanisms and systems that help achieve them.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will be able to identify privacy problems in systems and protocols,
+they will learn certain tools that
+allow to retrofit privacy.","
+We will study protocols and systems that keep user information private:
+- encrypted communication
+- traffic analysis attacks
+- onion routing and mix networks
+- deniable participation
+-private information retrieval
+- Scalability and performance challenges
+Required Reading:
+Papers handouts throughout the semester
+Additional Reading Material:
+page 2 / 3
+The cryptographic building blocks I will present in class and use through the class
+are also covered in Boneh and Shoup's book:
+http://toc.cryptobook.us/","
+Essay / Project / Final Assignment / Home Exam / Referat 75 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %
+Attendance / Participation in Field Excursion 5 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Advanced Topics in Online Privacy and Cybersecurity
+67561,A,4,1,Hebrew,"
+Teaching arrangement and method of instruction: Lecture + recitation","
+The course introduces the basic information measures: entropy, mutual
+information and divergence, and illustrates how to use those quantities for
+developing and analyzing performance of compression, communication and
+statistical inference systems.","
+To form a gentle introduction to the fascinating field of information theory
+Learning outcomes - On successful completion of this module, students should be
+able to:
+-Explain the basic ideas underlying lossless compression and design low-
+complexity lossless compression systems.
+-Explain the basic ideas underlying reliable communication over a noisy channel.
+-Compute the fundmemtal limits for basic problems in statistical inference,
+communication and compression.","
+-Information measures
+-Losslsess compression for sources with a known/unknown statistical model
+-Fano’s inequality and its application
+-Applications of information theory in statistics
+-Communication over a noisy channel and the channel capacity theorem
+Required Reading:
+Lecture note that will be uploaded to the course's website
+Additional Reading Material:
+page 2 / 3
+Cover, T. M., and Joy A. Thomas. ""Elements of information theory."" (2006).","
+Written / Oral / Practical Exam 90 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,ELEMENTS OF INFORMATION THEORY
+76553,B,4,1,Hebrew,"
+80%
+Teaching arrangement and method of instruction: Frontal","
+Computational Genomics","
+Basic tools and knowledge in computational genomics
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand and perform computational analysis of high-throughput genomic and
+epigenomic data","
+DNA sequencing methods
+Genome mapping
+mRNA-Seq - expression
+mRNA-Seq - assembly
+Stat. significance, Clustering, Spectral analysis
+ChIP-Seq analysis
+Single-cell RNA-seq
+Dimensionality reduction (PCA, tSNE, UMAP)
+DNA methylation
+3D genomics
+Required Reading:
+NA
+Additional Reading Material:
+NA
+page 2 / 3","
+Essay / Project / Final Assignment / Home Exam / Referat 60 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 40 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Computational Genomics
+67548,B,3,2,English and Hebrew,"
+none
+Teaching arrangement and method of instruction: Frontal.","
+A basic course in Information Theory: compression, communication, and the role of
+information measures in statistical inference.","
+Knowledge of basic terms in Information theory, main theorems, and most
+importantly: how to approach and analyze informational settings.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Formulate an information-related setting using appropriate terms. Understand
+what are the relevant informational quantities. Be able to solve simple problems.","
+1. Review of topics from the basic class, with extensions such as continuous
+distributions.
+2. Lossy source coding and joint source-channel coding.
+3. Statistical inference: Bounds on hypothesis testing, estimation and learning using
+information-theoretic quantities.
+4. Introduction to multi-terminal information theory: side information and multi-
+terminal problems.
+5. Time permitting, extensions: Polar codes, linear codes and lattices, secrecy and
+more.
+page 2 / 3
+Required Reading:
+Cover and Thomas: Elements of Information Theory (relevant chapters)
+Additional Reading Material:
+Gallager: Information theory and reliable communication
+Polyanskiy and Wu: Lecture notes on information theory
+Shannon: A Mathematical Theory of Communication","
+Essay / Project / Final Assignment / Home Exam / Referat 50 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 25 %
+Mid-terms exams 25 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,INFORMATION THEORY AND STATISTICAL INFERENCE
+67925,B,5,1,English,"
+0
+Teaching arrangement and method of instruction: Independent work.
+Throughout the course, students complete 12 projects that follow the chapters of
+the course book.","
+In this course, students will build a complete computer system — both hardware
+and software — from the ground up. The work is organized around 12 projects, each
+corresponding to a chapter in the accompanying textbook.
+We will begin with NAND gates and D flip-flops, and from these basic building
+blocks, construct all the hardware components of a simple yet complete computer.
+Students will then program this computer using an assembly language, for which
+they will write an assembler.
+Next, they will develop a compiler for a simple high-level, object-based language,
+using a stack-based virtual machine (VM) as an intermediate level.
+Finally, students will create a software library that functions as a basic operating
+system, and on top of it, develop a simple computer game.
+All this will be accomplished within a single semester, thanks to the extreme
+simplicity of each component, the simulators and testing tools provided, and the
+carefully designed course structure.
+By the end of the course, students will have a comprehensive understanding of how
+a complete computer system works — an understanding that will serve as a
+foundation for many topics in computer science.
+The course is based on independent work, guided by precise specifications. Weekly
+meetings are dedicated to clarifications, broader context, and practical insights.
+Work may be done individually or in pairs, and the final grade is based both on
+ongoing assignments and a final evaluation.
+The course is open to second-year undergraduate students and above.
+Course Roadmap:
+Chapter 0: Under the Hood
+An introductory chapter that presents a demo game (Pong) running on the
+simulated computer, to motivate the entire project. It raises essential questions:
+what hardware and software components are needed to make this application
+possible? This sets the stage for a full top-down overview of the system we are
+about to build.
+Chapter 1: Boolean Logic
+Starting from NAND gates, students build basic logic gates (AND, OR, NOT, XOR),
+page 2 / 5
+multiplexers, and multi-bit versions. Chips are implemented and tested using HDL
+(Hardware Description Language) and a hardware simulator.
+Chapter 2: Boolean Arithmetic
+Students implement basic arithmetic units: half-adder, full-adder, and multi-bit
+adders. Finally, they design and implement an Arithmetic Logic Unit (ALU).
+Chapter 3: Sequential Logic
+Using D flip-flops, students build sequential memory elements: registers, RAM units,
+and a counter that serves as the program counter.
+Chapter 4: Machine Language
+Introduction to the Hack machine language — a simple assembly language
+designed for the computer architecture built in this course.
+Chapter 5: Computer Architecture
+Integration of all previous components into a working hardware platform, including
+the CPU, memory, and I/O. Students explore how the architecture runs machine-
+language programs and how it interfaces with a memory-mapped screen and
+keyboard.
+Chapter 6: Assembler
+Students implement an assembler that translates Hack assembly code into binary
+machine code. The assembler is typically implemented in Python, but other object-
+oriented languages are acceptable.
+Chapters 7–8: Virtual Machine
+Design and implementation of a stack-based virtual machine that will serve as the
+compiler's intermediate target.
+Chapter 7: Stack arithmetic and logical operations.
+Chapter 8: Procedure calls, including call stack management.
+Chapter 9: High-Level Programming (Jack Language)
+Introduction to Jack, a simple, Java-like, object-based programming language.
+Students write interactive programs and games (e.g., Pong, Tetris).
+Chapters 10–11: Compilation
+Development of a two-phase Jack compiler:
+Chapter 10: Syntax analysis (parsing).
+Chapter 11: Code generation (translating Jack to VM code).
+Chapters 10-11: Compilation. We specify a Jack compiler designed to translate a
+collection of Jack classes into VM code. Chapter 10 focuses on syntax analysis, and
+Chapter 11 on semantics and code generation.
+Chapter 12: Operating System
+page 3 / 5
+Development of a basic OS library providing essential services: math utilities, string
+handling, I/O, and memory management.","
+- Students will build basic electronic components of a computer.
+- Students will implement three compilers for languages at different abstraction
+levels.
+- Students will develop a basic operating system.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+See ""Course Aims"" section.","
+1.Boolean Logic.
+2.Boolean Arithmetic.
+3.Sequential Logic.
+4.Machine Language.
+5.Computer Architecture.
+6.Assembler.
+7.Virtual Machine (Arithmetic).
+8.Continue Virtual Machine (Control)
+9.High Level Programming.
+10.Compilation.
+11.Continue Compilation (Code Generation)
+12.Operating System.
+Required Reading:
+Nisan, Noam, and Schocken, Shimon. The Elements of Computing Systems, Second
+Edition: Building a Modern Computer from First Principles. Cambridge: MIT Press,
+2021.
+page 4 / 5
+Additional Reading Material:
+NA","
+Computerized Exam - Personal Computer % 60
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 40 %","
+This course is an independent workshop, with most of the materials provided in
+English.
+A final exam in *Hebrew* will be held on campus if possible.
+The exam will take place via Exam Moodle (BYOD – Bring Your Own Device) and
+may require additional tools as determined by the university, such as SEB.
+The course requires prior knowledge of Python, particularly for text processing
+tasks.
+Powered by TCPDF (www.tcpdf.org)
+page 5 / 5",True,Computer Cons. Workshop: From Nand to Tetris
+67499,B,4,1,Hebrew,"
+90
+page 3 / 4
+Teaching arrangement and method of instruction: Lecture & Practice/Lab
+During the semester workshops for Unity and Belnder will be given","
+""Future Realities"" is a course of the Hebrew University, Bezalel and the Music and
+Dance Academy, with participation of additional art and design institutes, with
+support of the Jerusalem Development Authority, and cooperation of industry.
+The course is given in two formats: one is a full year course intended for all students
+(67468) and the second is a single semester course (this course) which is intended
+for students with former background in Unity or in the fields of VR/XR.
+The appearance of new ""reality changing"" technologies, which place us within
+different worlds, modifying the world around us, and enable creation of new and
+familiar realities, is opening unlimited possibilities for applications, as well as raising
+question regarding their influence on humanity and human perception.
+The course deals with these issues which lie in the border of the fields of science
+and technology and art and design, among many others.
+The course will mainly focus on understanding novel aspects of XR (Extended
+Reality) technologies - VR/AR/MR (Virtual Reality/Augmented Reality/Mixed Reality),
+and the Metaverse.
+As necessary, the course will expose the students to complementary topics such as
+Artificial Intelligence and HCI technologies that enable creating a full multi-
+perceptual experience.
+A Unity Workshop will be given s part of the course for Unity VR SDK and other
+advanced topics.
+The course is guided by Prof. Yair Bartal in collaboration with guest lecturers from
+academia and industry.
+The main goal of the course is the creation of a joint art/design work by
+collaboration in an interdisciplinary group, where each student contributes from
+their own expertise.
+The final projects are planned to be presented in an exhibition. Additionally, the
+best projects of the course will be given opportunities to participate in prestigious
+conferences and exhibitions, and advancement of projects with entrepreneurial
+potential.
+The appearance of new ""reality changing"" technologies, which place us within
+different worlds, modifying the world around us, and enable creation of new and
+page 2 / 4
+familiar realities, is opening unlimited possibilities for applications, as well as raising
+question regarding their influence on humanity and human perception.
+The course deals with these issues which lie in the border of the fields of science
+and technology and art and design.
+The course will mainly focus on understanding novel aspects of XR (Extended
+Reality) technologies - VR/AR/MR (Virtual Reality/Augmented Reality/Mixed Reality),
+and additionally the course will expose the students to complementary topics such
+as Artificial Intelligence and technologies that enable creating a full multi-perceptual
+experience, such as EEG, 3D printing, interactive internet technologies, human-
+machine interfaces, sensors, etc.
+The course is guided by Prof. Yair Bartal in collaboration with guest lecturers from
+academia and industry.
+The main goal of the course is the creation of a joint art/design work by
+collaboration in an interdisciplinary group, where each student contributes from
+their own expertise.
+The final projects are planned to be presented in an exhibition. Additionally, the
+best projects of the course will be given opportunities to participate in prestigious
+conferences and exhibitions.","
+Exposing the students to advanced technologies and their applications through art
+and design, and create high quality projects.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand various aspects of XR - VR/AR/MR technologies
+Work in an advanced Unity environment
+Work effectively in an integrated multidisciplinary team
+Create innovative, high-level multidisciplinary projects","
+Adavanced Spatial Computation - XR - AR, MR, VR:
+Interactive Experience design and Storytelling, Embodiment, Multiuser Network
+Environment, Hybrid Virtual and Real World Experiences, HCI aspects.
+Workshops - Unity
+NPC AI, Cinematics in Unity
+Required Reading:
+N/A
+Additional Reading Material:",,"
+https://futurexrealities.wixsite.com/2019
+The course is joint with Bezalel and a number of classes will be held there as
+necessary.
+Course Hours: 14:30 - 18:30.
+In the second half of the semester, two mini-hackaton events will be held for
+concentrated work on the final projects.
+Submissions in the course will include interim submissions throughout the semester,
+and submission of a concluding project at a later date after the exam period. Exact
+dates will be announced at the beginning of the semester.
+For deepening it is recommended to register also to the course 67879 (lab for
+students in 3rd year and over or grad).
+For further info please contact:
+futureXrealities@gmail.com
+Powered by TCPDF (www.tcpdf.org)
+page 4 / 4",True,Future XReaities 2 - VR/XR - New Technologies and Design for the Metaverse Age
+67895,A,2,2,English and Hebrew,"
+80
+Teaching arrangement and method of instruction:","
+Supercomputers are composed of hundreds of thousands to millions CPUs. They
+play a significant role in many areas. Many of the internet services rely on this
+technology; Supercomputers are also used for scientific computing and simulations
+in the academia and industry. A major problem in the frontier of computer science
+is that existing algorithms may not fit to supercomputers due to two main
+challenges:
+1) How to achieve high performance? In particular, how to deal with the major
+bottleneck: the cost of communication between processors and within the memory
+hierarchy. The communication costs much more time and energy than the costs of
+arithmetic computations (by orders of magnitude). Judging by hardware trends, the
+share of these communication costs in the total costs is likely to increase further.
+Hence the need for communication minimizing algorithms.
+2) How to ensure fault tolerance? Fault tolerance is required to handle computation
+errors: with the increase of machine size and the decrease of operating voltage, soft
+errors (bit flips) and hard errors (component failure) are expected to become more
+common. One has to make sure that if a CPU or GPU breaks down, the computed
+results remain trustworthy. This requires algorithms with fault detection and fault
+correction capabilities.","
+We will survey these challenges from theoretical and practical aspects, as they
+apply to various computations, such as matrix multiplication and linear algebra,
+FFT, sorting, graph algorithms, and dynamic programming.
+Topics to be covered include:
+- Theory: Communication lower bounds using combinatorial and geometric tools;
+Communication minimizing algorithms; Algorithmic approaches for ascertaining
+fault tolerance.
+- Practice: Software (e.g., automating the construction of new algorithms with
+specific properties); Hardware (e.g., implications of technological trends to
+algorithmic design; Applications (e.g., improving applications’ performance using
+known algorithms as well as application-driven algorithmic research).
+Students may chose to focus on theory, practice, or combine both.
+Graduate students and third year undergrads are welcomed.
+Prerequisite: Algorithms (67504).
+Learning outcomes - On successful completion of this module, students should be
+able to:
+page 2 / 3
+Students will be introduced to current challenges in parallel computing","
+Models of computations.
+Communication minimizing algorithms
+Communication costs lower bounds: sequential and parallel.
+Obliviousness to resources
+Networks
+Resilient computing
+Non-volatile memories
+Sorting Algorithms
+Bilinear algorithms
+Required Reading:
+TBA
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 80 %
+Active Participation / Team Assignment 20 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Algorithms for Supercomputers Advanced Seminar
+67731,A,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: workshop","
+One dimensional optimization problem.
+Convex functions [BV 3].
+Least squares [PSU 4].
+Unconstrained optimization [BV 9].
+Convex sets [BV 2].
+Constrained optimization over a convex set [B 2].
+Quiz.
+Standard convex optimization [BV 4].
+Duality and optimality conditions [BV 5].
+Interior point methods [BV 10-‐11].
+Semidefinite programming [papers].","
+See learning outcomes
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Identify functions and convex sets.
+Formulate a convex optimization problem and solve it numerical.
+Dual problem and develop optimal conditions.","
+One dimensional optimization problem.
+Convex functions [BV 3].
+Least squares [PSU 4].
+Unconstrained optimization [BV 9].
+Convex sets [BV 2].
+Constrained optimization over a convex set [B 2].
+Quiz.
+page 2 / 3
+Standard convex optimization [BV 4].
+Duality and optimality conditions [BV 5].
+Interior point methods [BV 10-‐11].
+Semidefinite programming [papers].
+Required Reading:
+Recommended to read Boyd's lecture notes from Stanford.
+Additional Reading Material:
+NA","
+Written / Oral / Practical Exam 80 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %","
+Boyd and Vandenberghe, Convex Optimization.
+Bertsekas, Nonlinear Programming.
+Peressini, Sullivan and Uhl, The Mathematics of Nonlinear programming.
+Nemirovski, Lecture notes.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Convex Optimization and Applications
+67594,A,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Frontal lectures (two per week)
+and practice (two hours per week)","
+Computer networks play a major role in almost every aspect of
+computing nowadays. In this course, we will learn the basic building blocks of
+modern computer networks and the theoretical insights behind them.
+We will focus on Internet architecture and protocols, covering
+the link layer through the application layer. In addition, we will cover more
+advanced topics such as performance analysis of network protocols, mobile
+communication, and security.","
+A thorough understanding of computer networks and major media protocols in use
+today.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will learn how computers communicate, how important
+communication protocols were designed and what were they critical considerations
+in their architectures. The students will also learn the layered communication model
+and what level of abstraction each layer provides the next.","
+Design principles of computer networks, The OSI layer model, Link layer and its
+protocol, reliable data transfer, switches and routers, forwarding and routing, TCP
+and congestion control, application layer protocols.
+Required Reading:
+NA
+Additional Reading Material:
+page 2 / 3
+James F. Kurose, Keith W. Ross, Computer Networking, A top-down approach. Fifth
+Edition
+D. Bertsekas and R. Gallager, Data Networks, Prentice Hall, 1992","
+Written / Oral / Practical Exam 75 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 25 %","
+Requirements for passing the course:
+1. Submission of all home assignments and achieving an average grade greater
+than 54
+2. Exam grade: greater than 54
+3. Final grade: at least 60
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Communication Networks
+67577,B,5,1,English and Hebrew,"
+0
+Teaching arrangement and method of instruction: lectures, recitations,
+programming labs, home exercises, hackathon
+page 2 / 4","
+This is an introductory course to the field of machine learning. The course will
+cover the foundations of statistical learning, and the applicability of machine
+learning to real world problems. In particular, we will address fundamental
+questions like: What is machine learning? What and how can we learn from data?
+We will also build a machine learning toolbox and will also cover additional models
+of learning such as unsupervised learning, clustering, generative models and
+representation learning. Besides the theoretical foundations, we will cover tools
+which were found useful in solving practical problems. In particular: Decision trees,
+deep learning, SVM, Nearest Neighbor, Boosting, PCA, Weighted Majority,
+convolution neural networks, recurrent neural networks, and transformers. The
+course will include theoretical exercises as well as empirical projects.
+To complete the course exercises, students would need to purchase a subscription
+to Google Colab Pro for 2 months. The current cost (Oct 24) is 10$ a month.
+Students in need off financial assistance can apply for it.
+For special requests regarding enrollment, please fill out this form:
+https://forms.gle/2owuGQGuwHHfc5717","
+Understand the foundation of learning theory and the major algorithms
+Learning outcomes - On successful completion of this module, students should be
+able to:
+define PAC learning.
+employ algorithms learnt in class.
+choose the appropriate algorithm for a given problem.
+prove basic results in the theory of learning.","
+A formal Learning Model
+PAC Model
+The Bias-Complexity Tradeoff
+No-Free-Lunch
+VC-dimension
+Linear Predictors
+Boosting
+SVM
+Deep neural networks
+Validation
+Stochastic Gradient Descent
+Regularized loss minimization
+Ridge Regression
+Decision Trees
+Nearest Neighbor
+Clustering
+Dimensionality Reduction
+Spectral Clustering
+Convolutional neural networks
+Recurrent Neural networks
+Transformers
+Ethical aspects of machine learning
+Generative Models
+Required Reading:
+N.A
+Additional Reading Material:
+1. Shai Shalev-Shwartz and Shai Ben-David, Understanding Machine Learning:
+From Theory to Algorithms. Cambridge University Press
+2. Jerome Friedman, Robert Tibshirani, and Trevor Hastie, The Elements of
+Statistical Learning 2nd Edition. Springer","
+Written Exam % 80
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %
+page 3 / 4","
+N.A
+Powered by TCPDF (www.tcpdf.org)
+page 4 / 4",True,Introduction to Machine Learning
+67685,B,3,1,Hebrew,"
+Teaching arrangement and method of instruction: frontal","
+This interdisciplinary course builds on the topics covered in Interaction 1 Course
+(pre-requisite) by delving deeper into the realm of creative processes and human-
+computer intuition. With an emphasis on contemporary issues in HCI, we will
+explore a wide range of mediums, starting with traditional crafts, progressing to
+engineering and formal thinking, and culminating in the examination of autonomous
+computerized creative agents (i.e. generators). Through readings of theoretical
+materials and hands-on activities, we will gain an understanding of the meaning of
+art, craft, and design work, the role of improvisation, and the distinction between
+analytical reflection and the intelligence of hands-on expertise and experience. By
+examining the holistic balance between human and computer interaction in the age
+of artificial intelligence, we will gain a comprehensive understanding of creative
+processes, style, and the characteristics of creativity.","
+see above
+Learning outcomes - On successful completion of this module, students should be
+able to:
+see above","
+Introduction to class, creative processes
+1
+The aura of an object
+2
+Structures and patterns
+3
+Personal style
+4
+CAD - direct manipulations
+5
+page 2 / 3
+CAD - parametric design
+6
+Midterm submission
+7
+CAD - generative convergence
+8
+CAD - statistical generation
+9
+Hybrid space 1
+10
+Hybrid space 2
+11
+A theory of creative consciousness
+12
+Projects submission
+13
+Required Reading:
+see above
+Additional Reading Material:
+see above","
+Essay / Project / Final Assignment / Home Exam / Referat 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Interaction 2
+67978,B,3,1,English,"
+0
+Teaching arrangement and method of instruction:","
+Data Science is an interdisciplinary field that deals with finding patterns in data.
+With the ever increasing amounts of digital data, the need for automated methods
+for data analysis is growing rapidly.
+Data science employs techniques from many areas, including statistics, machine
+learning and databases. It has a wide range of applications, from science and
+technology through business and society.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand what type of tools (and data) they need to approach a problem.","
+Tentative list of topics to be covered:
+* Useful background: Statistical inference
+* Similar Items, Distance Measures, Locality-Sensitive Hashing, Similarity-Preserving
+Summaries
+- Text similarity measures and text processing, text embedding, contrastive
+learning
+* Language models
+- BERT, GPT, T5
+* Information extraction
+page 2 / 3
+* Clustering, Hierarchical Clustering, Non-Euclidean Spaces
+* Graph Analysis
+- Social Networks, community detection, triangles, small world, graph embedding,
+link prediction
+* Recommendation Systems
+* Data Exploration, Visualization, and Feature Engineering
+* Experimental design
+- Randomized trials vs. observational studies, causality
+* MapReduce, Hadoop
+* Dimensionality Reduction
+* Mining Data Streams
+Required Reading:
+TBA
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 75 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %
+Mid-terms exams 10 %","
+Required: This is a grad class, or at least third year of BSc. Knowledge of at least
+one programming and/or scripting language.
+Basic knowledge of algorithms and probability.
+It is highly recommended to take an ML class before taking this one.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True, A Needle in a Data Haystack: Introduction to Data Science
+67664,B,3,2,Hebrew,"
+5% of the course grade is attendance
+Teaching arrangement and method of instruction: Teaching, TA","
+Advanced topics in natural language processing","
+• Be exposed to the cutting edge topics and get the tools needed for conducting
+research in the field
+• Get to know the leading models in the field and how to work with them
+• Get to know the leading evaluation methods and think about them critically
+• Get to know the open problems in the field
+Learning outcomes - On successful completion of this module, students should be
+able to:
+• Get to know the most recent state-of-the-art models
+• Identify biases / artifacts in models and datasets
+• Get to know the weaknesses of leading models
+• Listing and understanding the challenges of the NLP research community","
+• Background (2 lectures)
+• What is NLP? Why is it hard?
+• Classic NLP Applications
+ Coreference
+ Semantic parsing
+ NLI
+ Sentiment analysis
+ Translation
+• Representation learning
+• Large language models (what people actually do today) (2)
+o Finetuning, prompting, in-context learning
+page 2 / 3
+o probing
+• Understanding our Data (3)
+o Artifacts
+o Evaluation
+o Data collection
+o Data analysis
+• Research directions (5)
+o Retrieval (should models store knowledge in parameters or externally?),
+memorization
+o Efficiency
+o Multilinguality
+o Real-life applications
+o Multimodality
+o Social biases and toxicity
+Required Reading:
+-
+Additional Reading Material:
+-","
+Essay / Project / Final Assignment / Home Exam / Referat 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Advanced Natural Language Processing
+76558,A,4,1,Hebrew,"
+80%
+Teaching arrangement and method of instruction: Frontal","
+Algorithms in Computational Biology","
+Basic concepts in Computational Biology
+Learning outcomes - On successful completion of this module, students should be
+able to:
+NA","
+NA
+Required Reading:
+NA
+Additional Reading Material:
+Biological Sequence Analysis, by Durbin et al","
+Essay / Project / Final Assignment / Home Exam / Referat 40 %
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 15 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 35 %
+Mid-terms exams 10 %","
+page 2 / 3
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Algorithms in Computational Biology
+67503,A,3,1,Hebrew,"
+Protective score 15%
+Teaching arrangement and method of instruction:","
+In this hands-on workshop we will learn essential concepts in mobile and backend
+software development practices and processes such as source control, code review,
+testing, CI/CD, API design and more.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The student will deliver end-to-end working application (running on Android and
+backend) with functioning CI.","
+General:
+1. Kotlin
+2. Git & Github
+3. TDD, FIRST principle
+4. CI / CD with Github Action
+Android:
+1. Intro to Android
+2. The application Life-cycle
+3. Saving application state
+4. Basic UI, UI events
+5. MVVM, ViewModel and LiveData
+6. RecyclerView
+7. Fragments
+8. Permissions.
+9. Navigation
+10. ContentProvider.
+page 2 / 3
+11. HTTP basics for client side
+12. Android storage and Shared preferences
+Backend:
+1. Client vs. server
+2. Networking basics and HTTP
+3. Present Flask / FastAPI
+4. Backend design and architecture - API design (CRUD, REST...)
+5. communication patterns (sync vs. async)
+6. Break down a monolith in action
+7. Storage and databases
+8. Containerization and Cloudification
+9. Basic cloud concepts, What are containers?
+10. Production and Deployments
+Required Reading:
+Additional Reading Material:",,"
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Workshop in Modern Application Development
+67101,B,7,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Pre-recorded lectures, Frontal
+lectures, recitations and labs","
+Familiarity with Computer Science: Programming Python language and recognition
+of selected topics in computer science.","
+Design and realization of selected algorithms from computer science in the Python
+language.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Design and realization of selected algorithms from computer science in the Python
+language. Write complete programs in Python.","
+1. functions, expressions, variables, types ,casting
+2. Conditionals, Strings, parameter passing and return values
+3. Loops (for, while), lists, slicing, debugging basics, nested lists/loops
+4. Aliasing, scope, mutability, tuples, collections (set, dictionary), comprehension
+5. Numeric algorithms, Runtime analysis (exponents, finding roots via binary
+search, sorting and more)
+6. Recursion, run-time analysis of recursive functions O(nlogn sorting)
+7. Object oriented programming
+8. LinkedLists, trees.
+page 2 / 3
+9. Graphs, Exceptions.
+Additional potential topics:
+10. Backtracking
+11. 2nd order functions, closure, decorators
+12. Event-driven programming, GUI
+13. Generators, iterators, unit testing, assert
+Required Reading:
+NA
+Additional Reading Material:
+NA","
+Essay / Project / Final Assignment / Home Exam / Referat 50 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %","
+ומטלות במעבדה67099   יינתן ציון מגן עבור אינטרו לאינטרו
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Computer Science
+67912,B,4,2,English and Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture, 3 Exercises, Exam","
+The course will teach the core machine learning principles behind some of the
+most exciting recent progress in AI e.g. Text-to-Image, ChatGPT. While specific deep
+learning technologies change constantly, the core ML principles change much more
+slowly making their study very profitable. The course will give students an
+understanding of the principles, as well as the exciting recent applications. It will
+provide both the mathematical formalism and the intuition for the principles. The
+course will also develop practical understanding through two practical exercises.
+For completing the exercises in the course, students are required to purchase a
+subscription for one month for Google Colab Pro, which is current 10$ a month.
+Student who require financial assistance can apply for it.","
+This course will give the student an in-depth understanding of the core principles
+the lead the latest research and development in machine learning. The course will
+give the student experience in formulating and solving new problems with advance
+machine learning methods.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Ability to convert real world tasks into machine learning problems.
+Deep understanding of the principles at the core of advanced machine learning
+methods.
+Experience in implementing advanced machine learning methods in code.","
+Deep supervised learning (a unifying framework for ResNet and Transformers)
+PyTorch
+Generative models: autoregressive, variational inference, score/diffusion,
+distributional distance (integral probability metrics, GANs)
+Representation learning - fully supervised, self-supervised (augmentation and multi-
+page 2 / 3
+modal based), compositionality, disentanglement (ICA and non-linear)
+Self-supervised applications - retrieval, advanced clustering, anomaly detection,
+domain translation, source separation
+Learning with limited supervision - semi-supervised learning, domain generalization
+and adaptation
+Explainability
+Learning in unstructured modalities: graphs, time series, tabular data.
+Required Reading:
+None
+Additional Reading Material:","
+Computerized Exam - Personal Computer % 75
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 25 %","
+The evaluation will consist of a research project (75%) and quizes (25%). A small
+bonus will be awarded for attendance above the basic requirement.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Advanced Course in Machine Learning
+67528,A,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture and exercises","
+Software engineering deals mainly with the management of large-scale software
+projects, and not with the programming itself. This course will start with issues in
+advanced programming. Then we'll try to understand various aspects of software
+engineering, with emphasis on software lifecycle models. We'll learn about the
+Unified Rational Process and its use of UML, and compare it with agile methods and
+the development of open source software. In addition we'll consider software
+architectures, software testing, software evolution, software metrics, and human
+and social aspects of software development. We'll finish with a survey of
+monumental failures, and what can be done to avoid them.","
+See course description.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Describe and compare lifecycle models of software projects.
+Explain the difference between traditional and agile development approaches.
+Recommend a development style suitable for a certain project's characteristics.
+Develop models in UML.
+Plan a comprehensive test plan.
+Understand and appreciate the myriad factors influencing a software project.","
+See course description and course web site.
+Required Reading:
+None.
+Additional Reading Material:
+See course web site.
+page 2 / 3","
+Essay / Project / Final Assignment / Home Exam / Referat 30 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 70 %","
+Course web site: http://www.cs.huji.ac.il/~engi
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Software Engineering
+67538,B,6,1,Hebrew,"
+NA
+Teaching arrangement and method of instruction: guided project","
+Project and tutorial project supervised by faculty researchers. Participating
+requires teacher's approval.","
+Familiarity and experience with relevant research subject in computer science.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+NA","
+NA
+Required Reading:
+NA
+Additional Reading Material:
+NA","
+Essay / Project / Final Assignment / Home Exam / Referat 100 %
+page 2 / 3","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Tutorial Work
+67778,B,2,1,Hebrew,"
+70%
+Teaching arrangement and method of instruction: In-person (frontal)
+lecture covering theoretical content and sometimes in-class exercises.","
+Software Testing: Theory and Practice
+SW testing is an integral part of software development. In companies that use agile
+development methods, developers are expected to be involved in test design and
+test execution. Moreover, the profession of Software Testing is increasingly
+accepted as a specialization branch of software development.
+In this course, students will learn the basic terms and the theoretical background of
+software testing. The course includes practical exercises in class and as
+assignments.","
+The course covers the following topics:
+1. Basic principles and terms of SW testing
+2. Static and dynamic test techniques
+3. Unit testing
+4. Reviews
+5. Test automation
+6. Additional topics (AI testing, test planning; exploratory testing; performance
+testing; bug reporting; etc.)
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Upon successful completion of the course, students will be able to:
+• Describe the basic principles of SW testing
+• Explain the importance of SW testing in a project; how testing integrates with the
+development process and what does a SW tester do
+• Perform functional analysis of software, define a test strategy and design tests for
+this software
+• Define performance requirements and execute performance tests
+• Build automated tests
+• Effectively report bugs
+• Write unit tests
+• Review a document
+page 2 / 3","
+Basic testing principles
+Reviews
+Test Techniques
+Static testing
+Exploratory testing
+Unit testing
+Test automation
+Various test types (AI, performance, security and more)
+Test strategy and test planning
+Test design
+Testability
+Required Reading:
+Recommended reading list is published on the course’s Moodle site.
+The reading material is in English.
+Additional Reading Material:","
+Written Exam % 70
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 18 %
+Mid-terms exams 12 %","
+In the 2025 version we made modifications in an attempt to match the exercise
+load to the credit-points weight of this course.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Software Testing
+67099,B,0,1,Hebrew,"
+0 (All online)
+Teaching arrangement and method of instruction:","
+Many students of course 67101 (Introduction to Computer Science) struggled with
+knowledge gaps in the semester, due to academic pressure and fast material
+advancements.
+This course offers computer science freshmen students to get familiar with python3,
+to ease the difficulties in their first year.
+This course is an optional self-taught course (the material is all online), and its
+grade affects merely as magen points to the final grade of course 67101.","
+A basic academic familiarisation with the python3 programming language, which
+will be extended in 67101.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Use python for solving basic problems.","
+Basic familiarisation of programming basics
+Variables
+Variables types
+Strings
+Conditions
+Loops
+List and python data structures
+Required Reading:
+In the course's moodle website
+Additional Reading Material:
+page 2 / 3","
+Computerized Exam - At the cluster % 100","
+This course is highly recommended for all students of all levels.
+This course suggests magen points to 67101.
+This course, including the final exam, is done exclusively before the semester
+starts.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,First Steps in Programming
+67564,A,4,1,Hebrew,"
+Teaching arrangement and method of instruction: Frontal lecture and recitations","
+This is an advanced course in Machine Learning which adopts the view that the
+best way to make machines that can learn from data is to
+use the tools of Bayesian inference, The methods will be illustrated with practical
+problems.","
+Understand the methods of Bayesian Machine Learning and apply them to
+practical problems.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand the principles behind Bayesian Machine Learning.
+Apply methods such as Bayesian Model Selection, Gaussian Process Regression to
+real problems.","
+Topics include The Bayesian Philosophy, Bayesian regression and classification,
+Gaussian Processes, Latent Variable Models, Mixture Models and sampling
+algorithms.
+Required Reading:
+none
+Additional Reading Material:
+K. Murphy “Machine Learning: A Probabilistic Perspective”
+C. Bishop “ Pattern recognition and machine learning”
+Rasmussen and Williams ""Gaussian Processes for Machine Learning"".
+page 2 / 3","
+Written / Oral / Practical Exam 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Bayesian Machine Learning
+67596,B,4,2,English and Hebrew,"
+0
+Teaching arrangement and method of instruction: Lectures and Student's Seminar","
+Introduction to Quantum Computation via Quantum Circuits; Basic Quantum
+Algorithms including Shor's Integer Factoring and Grover's Search algorithms; Lower
+bounds in the Quantum Query Model; Quantum Error Correcting Codes and
+Quantum Fault-Tolerant Computation;
+Quantum Key Distribution; Quantum Communication Complexity.","
+The objectives of the course are to bring graduate students up to speed with the
+state of the art in quantum computation, and to prepare them to work on research
+problems in quantum computing.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Read research articles in Quantum Computation and work on research problems in
+Quantum Computation.","
+Introduction to Quantum Computation via Quantum Circuits; Basic Quantum
+Algorithms including Shor's Integer Factoring and Grover's Search algorithms; Lower
+bounds in the Quantum Query Model; Quantum Error Correcting Codes and
+Quantum Fault-Tolerant Computation;
+Quantum Key Distribution; Quantum Communication Complexity.
+Required Reading:
+Useful books for the course are Quantum Computation and Quantum Information,
+by Michael Nielsen and Ike Chuang; Classical and Quantum Computation by Kitaev,
+Shen, and Vyalyi; Quantum Computing Since Democritus by Aaronson; and
+Quantum Information Theory by Wilde.
+Additional Reading Material:
+page 2 / 3","
+Essay / Project / Final Assignment / Home Exam / Referat 100 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Quantum Computation
+80181,B,5,1,Hebrew,"
+none
+Teaching arrangement and method of instruction: lecture + exercise session
+page 2 / 3","
+1. Set theory, Logic
+2. Functions, Permutations
+3. Relations, Equivalence relations, Partial Order
+4. Counting problems
+5. Pascal Triangle, Binomial and Multinomial formulas
+6. Reflection method, Catalan numbers
+7. Inclusion-exclusion principal and its applications
+8. Pigeonhole principle, Erdos-Szekeres theorem
+9. Complete Induction, Recursion, Fibonacci numbers
+10. Cardinalities, Countable Sets, Cantor Diagonal
+11. Graphs, Connected Components, Trees, Bipartite graphs, Plane graphs, Euler
+formula, Hamiltonian cycles, Euler cycles, Matching, Hall’s theorem
+Additional topics may be studied.","
+Providing basic notions of Discrete Math and developing the ability to solve
+problems.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Solve elementary problems in set theory, combinatorics, and graph theory.","
+1. Set theory, Logic
+2. Functions, Permutations
+3. Relations, Equivalence relations, Partial Order
+4. Counting problems
+5. Pascal Triangle, Binomial and Multinomial formulas
+6. Reflection method, Catalan numbers
+7. Inclusion-exclusion principal and its applications
+8. Pigeonhole principle, Erdos-Szekeres theorem
+9. Complete Induction, Recursion, Fibonacci numbers
+10. Cardinalities, Countable Sets, Cantor Diagonal
+11. Graphs, Connected Components, Trees, Bipartite graphs, Plane graphs, Euler
+formula, Hamiltonian cycles, Euler cycles, Matching, Hall’s theorem
+Additional topics may be studied.
+Required Reading:
+none
+Additional Reading Material:
+Nati Liniel, Michal Parnas,
+Discrete Mathematics (Hebrew)","
+Written / Oral / Practical Exam 90 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+Each week, there will be a quiz in Moodle. Grades of the quizzes contribute up to
+10% ""magen"" to the exam grade.
+Grading schemes in semester A and semester B may be different. See the course
+regulations on the website in Moodle.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,DISCRETE MATHEMATICS
+67658,A,3,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Oral presentations, accompanied
+by theoretical and programming exercises.","
+Natural Langue Processing (NLP) addresses the automatic analysis of text and
+speech, and interfaces with various fields such as formal languages, machine
+learning, linguistics and cognitive psychology. It also has a variety of applications,
+e.g., in machine translation, information retrieval, and human-computer interaction.
+The course will present the main challenges the field is facing and (mostly
+statistical) techniques for addressing them.","
+Acquaintance with the main problems of the field, its existing capabilities and
+hands-on experience in implementing them.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Implement basic techniques in Natural Language Processing, and get a basic
+understanding of the current literature in the field.","
+1. Language models, smoothing and neural language models
+2. Bag of words models
+3. Log-linear models and feed-forward neural networks
+4. Linear chain methods,
+tagging, named entity recognition
+5. Recurrent neural networks
+6. Vector space models of semantics
+7. Sentiment analysis
+8. Syntactic parsing
+9. Transformers
+10. Pretraining and Foundation Models
+11. Machine translation
+page 2 / 3
+Required Reading:
+--
+Additional Reading Material:
+https://web.stanford.edu/~jurafsky/slp3/","
+Written / Oral / Practical Exam 70 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %","
+There will be five exercises (all mandatory). Some of them theoretical and some
+will involve programming.
+(in standard years, there are five exercises)
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Natural Language Processing
+67691,A,3,2,English and Hebrew,"
+Teaching arrangement and method of instruction:","
+The modern economy is moving into digital mediums, and one should consider
+computational aspects when designing modern economic systems.
+In this course we will cover basic concepts in this field. We will start from basic
+concepts in economics and game theory, and explore connections to concepts from
+CS – algorithms, efficiency, learning and online algorithms.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Familiarity with basic concepts in the field.","
+Introduction of basic concepts in game theory – Game, strategies, equilibrium.
+How to asses an equilibrium – Price of Anarchy and Price of Stability.
+Generalized equilibrium concepts and convergence via learning dynamics.
+Mechanism design – auctions and more. Computational aspects, online models.
+Market equilibrium – algorithms and computational aspects.
+Fair allocation of items.
+Required Reading:
+None.
+page 2 / 3
+Additional Reading Material:
+• Twenty Lectures on Algorithmic Game Theory, Tim Roughgarden.
+• Game Theory Alive, Karlin/Peres.
+• Mechanism Design and Approximation, Jason Hartline.
+• Algorithmic Game Theory, Cambridge University Press","
+Written Exam % 90
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Economics and Computation
+67465,B,3,1,English and Hebrew,"
+100 Mandatory attendance
+Teaching arrangement and method of instruction: Classes and tutorials, in addition
+to workshop","
+The course will prepare the students to participate in the international ICPC
+Southwestern Europe Regional Contest (SWERC). A team of three students will be
+sent to participate in the contest that will be held in Europe in November 2025.
+To register you should read carefully and fill up the following form:
+https://forms.gle/4xPq7HqfZp57NNYH6
+An acceptance, conditional acceptance or rejection notification will be sent before
+the beginning of the semester.","
+The course is designed to enhance students' abilities in solving complex problems
+and mastering efficient programming techniques.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+On successful completion of this module students should be able to solve various
+programming challenges and to implement their solutions efficiently.","
+C++, data structures, problem solving paradigms, number theory, graph theory,
+computational geometry, dynamic programming, string processing and more.
+Required Reading:
+TBD
+Additional Reading Material:
+page 2 / 3","
+Computerized Exam - At the cluster % 70
+Active Participation / Team Assignment 15 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 15 %","
+To register you should fill up the following form:
+https://forms.gle/4xPq7HqfZp57NNYH6
+An acceptance, conditional acceptance or rejection notification will be sent before
+the beginning of the semester.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Competitive Programming
+67790,A,3,2,English and Hebrew,"
+100
+Teaching arrangement and method of instruction: frontal","
+The course is intended for students who are interested in complexity and
+theoretical computer science. We will see how mathematical proofs can be verified
+by reading a constant number of bits from the proof. The course involves
+techniques from coding theory, algebra, and analysis.","
+To teach probabilistically checkable proofs (PCP)
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understand techniques in PCP theory.","
+Error correcting codes, Reed Solomon, Reed Muller, and Hadamard codes. Local
+checking of codes and list decoding, PCP, two player games and parallel repetition,
+and hardness of approximation problems.
+Required Reading:
+none
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 100 %","
+page 2 / 3
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Probabilitically Checkable Proofs
+67692,A,2,1,Hebrew,"
+80
+Teaching arrangement and method of instruction:","
+The Interaction Seminar will delve into the current and pressing issues surrounding
+our relationship with the natural and artificial world and the impact of
+computational technology on this relationship. Through reflective and philosophical
+discussions, cognitive analysis, and critical inquiry, we will explore the role of
+technology and the essence of the interaction. The seminar will also delve into
+contemporary issues such as virtual addiction and the implications of technology on
+freedom of consciousness. The seminar will be student-led, with each session being
+prepared by a different student, ensuring that the content is current and relevant to
+the latest developments and trends in the field.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+see above","
+see above
+Required Reading:
+see above
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 95 %
+page 2 / 3
+Attendance / Participation in Field Excursion 5 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Interaction Seminar
+67684,A,3,1,Hebrew,"
+60
+Teaching arrangement and method of instruction: frontal","
+This interdisciplinary course will explore human interaction with our natural and
+technological environments. By blending fields such as anthropology, history,
+biology and cognitive science, and human-computer interaction, we will investigate
+fundamental questions related to human senses, perception, and consciousness.
+Using the concept of paradigm, we will examine how human beings have changed
+their relationship with the environment and how these changes are closely tied to
+reflective thinking, science, and the emergence of our technological world.
+Additionally, we will investigate how technological tools have affected our
+perception of reality and how technology reflects these changes. We will place a
+special emphasis on the development of technological interfaces and design
+processes, including mechanical, electronic, and digital, to understand deeper
+issues in design and the human mind. We will also look into advancements and
+issues surrounding interaction with computers and digital technology since the
+mid-20th century, and examine various interaction paradigms.","
+see ""Course description""
+Learning outcomes - On successful completion of this module, students should be
+able to:
+see ""Course description""","
+Paradigms and perceptual revolutions
+1
+Intro. to the perception of reality: nature
+2
+Intro. to the perception of reality: human
+3
+Intro. to the perception of reality: culture
+4
+page 2 / 3
+The basics of technological sensing a
+5
+The basics of technological sensing b
+6
+Midterm exam and conversation
+7
+Human-computer interfaces & design a
+8
+Human-computer interfaces & design b
+9
+Theory of human-computer interaction a
+10
+Theory of human-computer interaction b
+11
+Theory of human-computer interaction c
+12
+Human creativity in the age of AI
+13
+Required Reading:
+see ""Course description""
+Additional Reading Material:
+Eduardo Kohn - How Forests Think: Toward an Anthropology Beyond the Human
+Jared Diamond - Guns, Germs, and Steel: The Fates of Human Societies
+Yvonne Rogers - HCI Theory - Classical, Modern, and Contemporary
+Don Norman - The Design of Everyday Things","
+Written / Oral / Practical Exam 65 %
+Mid-terms exams 25 %
+Attendance / Participation in Field Excursion 10 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Interaction 1
+67651,B,5,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lectures, TA sessions, homework
+problem sets","
+Introductory course in signal processing, focusing on linear systems, the basic
+transform for harmonic analysis of signals, sampling theory and the spectral
+analysis of digital signals.","
+Understand the principles of linear systems analysis in continuous and discrete
+time, spectral signals analysis, sampling spectral analysis of digital signals.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Analyze linear systems in continuous and discrete time, understand and
+implement the basics of harmonic signal analysis and understand the basic of
+sampling theory. Implement the basic principles of spectral analysis in the Matlab.","
+Linear Systems, causality, convolution and stability
+Discrete and continuous Fourier series
+Discrete and continuous Fourier transforms
+Sampling theorem, interpolation, decimation
+The DTFT transform
+The DFT transform
+short time Fourier transform
+Z transforms and feedback
+Required Reading:
+None
+page 2 / 3
+Additional Reading Material:
+""Linear systems and Signals"" by B.P. Lathi
+""A course in digital signal processing"" by B. Porat
+""Signals and Systems"" by Oppenheim and Willsky
+Mathworks Matlab tutorial","
+Written Exam % 70
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %
+Mid-terms exams 20 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Signal Processing
+67866,A,2,2,English and Hebrew,"
+80
+Teaching arrangement and method of instruction: Lectures given by the teacher
+and the students","
+A seminar where students will present the most recent research on Bitcoin and
+other cryptocurrencies. Including security of the currency, theoretical models for its
+operation, consensus, cryptographic primitives.","
+To deeply understand the Bitcoin protocol, the innovation that it offers, its
+theoretical underpinnings, and the challenges that the system faces.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+to understand how Bitcoin works and how related systems operate","
+Bitcoin mining, security, mining pools, double spending, proof of work, privacy and
+mixing, 2.0 protocols, p2p overlay network, incentives in Bitcoin
+Required Reading:
+None
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 90 %
+Active Participation / Team Assignment 10 %
+page 2 / 3","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Bitcoin and Crypto-Currencies Seminar
+67601,B,5,2,English and Hebrew,"
+Work in the lab, regular meetings with the adviser and attending group meetings.
+Teaching arrangement and method of instruction: Experimental lab work and data
+analysis","
+Experimental research on the mechanisms of flight control in insects.","
+Participate in experimental research from the stage of formulating a research
+question, performing measurements, data analysis, and deriving conclusions.
+Relevant literature survey. Writing a final report.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Students will be able to design a scientific experiments related to the flight of
+insects or to the development of an autonomous aerial vehicle, perform a
+measurement using a system of fast-cameras, analyze the measurements and
+calculate 3D motion, and analyze the motion, e.g. using a model.","
+3D imaging using fast cameras, image and video processing, calculating
+aerodynamic forces and moments, modeling.
+Required Reading:
+Central papers in the field. Will be determined during the project.
+Additional Reading Material:
+www.beatus-lab.org","
+Essay / Project / Final Assignment / Home Exam / Referat 100 %
+page 2 / 3","
+The project includes writing a final report. Number of course participants is limited.
+Please contact the teacher before enrolling to the course.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Research Project: Flight Control
+80134,B,6,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture + exercise","
+Systems of Linear Equations. Matrices. Fields. Vector Spaces. Subspaces. Span.
+Linear Independence. Basis. Dimension. Rank. Affine subspaces. Linear
+Transformations. Kernel and Image. Determinants.
+Other or additional topics may be studied.","
+Introduction to Linear Algebra.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Familiarity with the definition of a Field, a Vector Space, a Basis, and a
+spanning set.
+To prove theorems regarding the basic properties of vector spaces.
+The concept of a linear transformation and its matrix representation, and the
+concept of a determinant.
+Applications of linear spaces and transformations to analyze solutions to
+systems of linear equations.","
+Systems of Linear Equations. Matrices. Fields. Vector Spaces. Subspaces. Span.
+Linear Independence. Basis. Dimension. Rank. Affine subspaces. Linear
+page 2 / 3
+Transformations. Kernel and Image. Determinants.
+Other or additional topics may be studied.
+Required Reading:
+none
+Additional Reading Material:
+K.Hoffman, R.Kunze,
+Linear Algebra","
+Written / Oral / Practical Exam 95 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 5 %","
+The workshops in course 80034 accompany the course (active recitation).
+Participation in the workshop is not mandatory but contributes up to 10% ""magen""
+to the exam grade, proportional to the number of sessions the student attends.
+Grading schemes in semester A and semester B may be different. See the course
+regulations on the website in Moodle.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,LINEAR ALGEBRA (1)
+67504,B,5,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lectures + tutorials","
+The course describes a wide array of basic and advanced algorithms.","
+Developing ""algorithmic thinking"" by presenting a wide array of algorithmic
+problems and their solutions.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+know and apply the main algorithmic techniques
+understand and apply the mathematical tools and ideas which underlie the
+algorithmic techniques
+apply main algorithm analysis techniques to asses the complexity of an algorithm
+recognize (some) problems to be computationally hard and design an
+approximation algorithm in this case
+analyze an algorithmic problem and decide on an appropriate algorithmic
+technique for its solution","
+Design and analysis of efficient algorithms for basic and advanced algorithmic
+problems. This includes greedy algorithms, dynamic programming, approximation
+page 2 / 3
+algorithms, network flow, fast Fourier transform and applications, number
+theoretical algorithms, cryptography, and computational linear algebra
+Required Reading:
+none
+Additional Reading Material:
+Introduction to Algorithms, by T. Cormen, C. Leiserson, R. Rivest, and C. Stein.
+Second Edition.
+Algorithm Design, by J. Kleinberg and E. Tardos
+Algorithms, by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani","
+Written / Oral / Practical Exam 80 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %","
+midterm is a 10% Magen for the final grade
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Algorithms
+67927,B,2,2,English,"
+80
+Teaching arrangement and method of instruction: Guest lecturers","
+Research Seminar for researchers and graduate students in the area.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Be familiar with some of recent research in the area.","
+Varies. See https://www.cs.huji.ac.il/page/586
+Required Reading:
+--
+Additional Reading Material:","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 100 %","
+Students who wish to get credit for this course should contact one of the
+page 2 / 3
+instructors who will set the requirements (typically a short project related to one of
+the talks) in addition to regular in-person attendance in the talks.
+Third year BSc students can register following approval from the seminar
+coordinators (email your grade sheet).
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Research Seminar in Economics and Computation
+67677,A,2,2,English and Hebrew,"
+0
+Teaching arrangement and method of instruction:","
+In recent years, especially due to the emergence of the Internet, new research
+directions combine computational issues with economic and game-theoretic issues.
+This course will present central results from this border.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will be able to combine computational and economic considerations,
+where appropriate.","
+Mechanism design, auctions including combinatorial auctions and ad auctions,
+""price of anarchy"", digital goods, learning in games, potential games, equilibrium
+computation, and related topics.
+Required Reading:
+Selected chapter from the book ALGORITHMIC GAME THEORY edited by NISAN,
+ROUGHGARDE, TARDOS, VAZIRANI published by CAMBRIDGE UNIVERSITY PRESS
+(free online edition available)
+Additional Reading Material:","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+page 2 / 3
+/ Forum / Simulation / others 100 %","
+Givat-Ram Campus.
+Third year BSc students can register following approval from the course
+coordinators (email your grade sheet).
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Issues on Border of Economics and Computation
+80132,B,7,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Lecture + exercise","
+1) Derivatives:
+Definition, derivation rules. Fermat-Rolle-Lagrange-Cauchy theorems.
+Application to study of functions: monotonicity, extremal points, convexity (Jensen
+inequality). Extremum problems.
+Taylor polynomial, Taylor remainder, Taylor Theorems: Lagrange form of the
+remainder, asymptotics of the remainder.
+L'Hopital's rule.
+2) Integral: Riemann's sums, Riemann's integral, improper integral.
+(Uniform continuity),
+Fundamental Theorem,
+Integration by parts,
+Integration of rational functions, trigonometric functions and rational functions of
+trigonometric functions.
+Taylor remainder in integral form. Integral mean value theorem.
+Improper integral: in a bounded or unbounded segement, conditional convergence
+vs. absolute convergence, Gamma function.
+3) Series: Positive series, alternating series, general series, convergence tests.
+permutations.
+Other topics as time allows.
+oooooooooooooooooooo","
+Same as in learning outcomes.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Ability to prove and apply the theorems presented in the course.
+Ability to apply correctly the mathematical methodology in the context of the
+course.
+page 2 / 3
+Acquiring the fundamentals as well as basic familiarity with the field which will
+assist in the understanding of advanced subjects.
+Ability to understanding and explain the subjects taught in the course.","
+1) Derivation
+2) Integration
+3) sequences and series of functions.
+Required Reading:
+None
+Additional Reading Material:
+"".. מייזלר, ""חשבון אינפיניטסימלי1
+2. Rudin, principles of mathematical analysis
+3. Courant and John, Introduction to Calculus and Analysis I
+4. Spivak, Calculus
+.. הוכמן, חשבון אינפיניטסימלי5","
+Written Exam % 90
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,INFINITESIMAL CALCULUS (2)
+67611,B,4,1,Hebrew,"
+Teaching arrangement and method of instruction: Frontal","
+Introductory class to frontend logic design and verification of digital logic using
+Verilog and SystemVerilog","
+Introduce the students to the methodology and challenges of logic design and
+verification, as there are used in ASIC and digital system design. The class gives the
+students both theoretical and practical experience in that field.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will be able to interpret and implement logical functions using digital
+circuits. They will be able to describe the physical implementation of modern digital
+circuits defined by HDL (Verilog). Execute optimization techniques for various digital
+circuits. implement digital arithmetic computations using logic gates and registers.
+Construct and design digital circuits using standard digital blocks. Differentiate and
+learn to design synchronous and asynchronous systems. Understand the
+partitioning of control and Datapath and know how to design FSMs (Finite-State-
+Machines). Be acquainted with design methods like pipelining. Know and be
+acquainted with modern validation techniques to validate the design using
+SystemVerilog. Understand how to better design using Verilog for seamless
+synthesis into logic structures. Know and understand timing constraints of digital
+systems design and adjust the design to accommodate these constraints.","
+1.Course introduction and Boolean algebra
+a.Course flow and requirements
+b.Design basics, and logic design flow
+c.Boolean algebra to Karnaugh maps - introduction to digital systems
+2.From Analog to Digital
+a.From transistor to logic gates. Use of CMOS (complementary logic) for design
+b.Principles of design (top-down, modularity, Datapath and control)
+c.Logic design flows: From Spec to gates
+page 2 / 3
+d.Preliminary timing constraints and implications on design
+e.Complex gates
+f.Dynamic/Pre-charged logic
+g.Latches and FF
+h.Adders
+i.Clocking, delays and synchronous communication
+j.Timing verification
+k.Introduction to HDL/RTL
+3.Introduction to Verilog
+4.Introduction to SystemVerilog (testbench, instantiations etc.)
+5.Sequential Logic, metastability and Finite State Machines (FSM)
+6.Logic elements:
+a.Decoder
+b.Demultiplexer
+c.Encoder
+d.Multiplexer
+e. Adders/subtractors
+f.More on Flip-Flops
+7.Memories: Internal ASIC memories type, external memories, Buses, PLD's and
+FPGA's
+8.Parametrization, multiple clock domains design and Low power design
+9.The 8 bits Gumnut microprocessor
+10.Design Verification
+11.Pipelining
+Required Reading:
+Peter Ashenden's book ""Digital Design - and Embedded Systems Approach Using
+Verilog."" Selected pages
+Additional Reading Material:","
+Written Exam % 76
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 24 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Frontend design using Verilog
+67618,A,2,2,English and Hebrew,"
+100
+Teaching arrangement and method of instruction: frontal lectures","
+During the semester, researchers will present new results on varying topics related
+to the theory of machine learning. The two last meetings will be dedicated to
+student presentations of newly published papers in this field.","
+Familiarize the students with the state of the art results in machine learning theory
+and teach them how to read and present a paper.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The ability to read and present current research papers in the theory of machine
+learning.","
+changes annually, see course website
+Required Reading:
+NA
+Additional Reading Material:
+NA","
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 100 %
+page 2 / 3","
+NA
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Advanced Topics in Machine Learning
+67100,B,0,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Online learning.","
+Basic course to get acquainted with the digital working environment of the school
+for computer science and engineering.","
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Use the command-line shell in Linux-based operating systems, get around the HUJI
+CSE environment, use virtualenv and virtual computers, and work with Git.","
+- Linux: command line, filesystem, users, permissions, pipelining, input/output
+redirection, basic tools, text editing, process management.
+- HUJI CSE environment: special folders, disk space management, connecting from
+the outside.
+- Virtual environments: python's virtualenv, virtual machines.
+- Git: basic usage.
+Required Reading:
+Most of the course is based on:
+https://wiki.cs.huji.ac.il
+http://wiki.cs.huji.ac.il/wikis/MediaWiki/cs/images/cs/images/c/c9/Intro2CSE.pdf
+Additional material is supplied in the moodle.
+Additional Reading Material:
+page 2 / 3
+A similar course which covers roughly the same material, but in English, can be
+found here:
+https://missing.csail.mit.edu/","
+Home Exam % 50
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %","
+The final grade is either 'pass' or 'fail'.
+The students must participate in an online home exam to pass. Instructions are
+described in the course's website.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,System Introduction for CS
+67818,A,3,1,Hebrew,"
+50
+Teaching arrangement and method of instruction:","
+In this course we will study and apply data science methodologies in a project-
+centered manner. We’ll first cover the different parts of the workflow, with an
+emphasis on the following stages:
+Data cleaning and exploratory analysis
+Feature engineering and generation
+Creating a machine learning based solution, tuning it an analysing it.
+The course then moves on to a more applied part, made of a group project.","
+Gaining an understanding of and experience in the tasks involved in an end to end
+data science project.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Lead end to end projects in the field of data science.","
+Exploratory data analysis: visualization of features of different kinds, analysing
+inter-feature relationships.
+Feature engineering methods: transformations, aggregations, data type dependent
+enrichment (geospatial, categorical and so on), imputation methods.
+Machine learning modeling: selecting a model, fitting our dataset to it,
+hyperparameter search methods, ensembling methods.
+Model analysis and comparison: success metrics, feature importances and error
+analysis.
+Required Reading:
+None
+page 2 / 3
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 60 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 30 %
+Other 10 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Applied Competitive Lab in Data Science
+67509,A,3,2,English,"
+none
+Teaching arrangement and method of instruction: Lecture and homework
+assignments","
+The course will focus on models of computation under uncertainty, selecting from
+the following repertoire:
+a. Competitive analysis of online algorithms.
+b. No regret analysis and online learning.
+c. Stochastic programming.
+d. Markov decision problems.","
+Teach state-of-the-art theoretical results at a graduate level.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Familiarity with fundamental models and concepts.
+Knowledge of the taught results.
+Problem solving similar to the examples that were taught.","
+varies
+Required Reading:
+none
+Additional Reading Material:
+none","
+page 2 / 3
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Online Computing and Decision under Uncertainty
+67539,B,2,2,English and Hebrew,"
+80
+Teaching arrangement and method of instruction: Lectures + independent reading
+of research papers","
+LLMs and AI Agents for topics such as:
+Answering scientific and medical questions
+Searching, summarizing and structuring complex scientific and clinical texts
+Multimodal Scientific/Clinical AI (vision-language models, tabular reasoning,
+molecule + text representations)
+Scientific knowledge graph reasoning and automated construction by mining huge
+corpora
+Scientific fact-checking (claim verification, detecting false scientific/medical claims)
+Biomedical predictions (e.g., predicting hospital patient outcomes, predicting drug
+synergies)
+Hypothesis generation (idea Agents for, e.g., generating new algorithms, new
+molecules, new social science experiment ideas)
+Scientific data analysis via LLM Agents that write and execute code
+Automated critique of scientific papers (peer review Agents)
+AI assisted writing","
+Learn and apply advanced methods in the field, prepare for research in the field
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Read research papers in the field
+Use advanced methods and develop tools
+Conduct initial independent research
+page 2 / 4","
+LLMs and AI Agents for topics such as:
+Answering scientific and medical questions
+Searching, summarizing and structuring complex scientific and clinical texts
+Multimodal Scientific/Clinical AI (vision-language models, tabular reasoning,
+molecule + text representations)
+Scientific knowledge graph reasoning and automated construction by mining huge
+corpora
+Scientific fact-checking (claim verification, detecting false scientific/medical claims)
+Biomedical predictions (e.g., predicting hospital patient outcomes, predicting drug
+synergies)
+Hypothesis generation (idea Agents for, e.g., generating new algorithms, new
+molecules, new social science experiment ideas)
+Scientific data analysis via LLM Agents that write and execute code
+Automated critique of scientific papers (peer review Agents)
+AI assisted writing
+Required Reading:
+Papers to be announced
+Additional Reading Material:
+https://sites.google.com/view/coling2024-paper-lifecycle/
+https://www.wired.com/story/ai-scientist-ubc-lab/
+page 3 / 4
+https://www.nature.com/articles/d41586-024-02842-3","
+Essay / Project / Final Assignment / Home Exam / Referat 70 %
+Presentation / Poster Presentation / Lecture/ Seminar / Pro-seminar / Research
+proposal 10 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 20 %","
+Projects will be done in pairs. Each team will present their project proposal as an
+intermediate requirement.
+2-3 home assignments.
+Powered by TCPDF (www.tcpdf.org)
+page 4 / 4",True,LLMs and AI Agents for Science and Medicine
+67125,B,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction:","
+In this course we will learn object oriented design patterns using Java","
+1. Learning OOP principles
+2. Learning Java
+3. Learning advanced coding skills
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Understanding and having the ability to program using advanced OOP principles","
+Java: javadoc, debugging, collections, generics, exceptions, streams, nested
+classes
+OOP: classes, objects, constructors, static/non-static members, inheritance,
+overloading, interfaces, polymorphism, encapsulation.
+OOP principles: writing modular code, design patterns
+Functional Programming
+Required Reading:
+NA
+page 2 / 3
+Additional Reading Material:
+NA","
+Computerized Exam - At the cluster % 60
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 40 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Object Oriented
+76562,B,3,1,Hebrew,"
+70%
+Teaching arrangement and method of instruction: Frontal teaching
+Small groups guidance for final projects during a two-day hackathon","
+Introductory course to computational structural biology. The course will focus on
+general methods for processing three- and four-dimensional datasets, such as
+pattern recognition, surface and volume matching, as well as recent advances
+brought by deep learning and probabilistic modeling.
+We will learn how these algorithms and approaches are used in Computational
+Structural Biology for spatial and spatiotemporal modeling of macromolecules.","
+Review of methods for processing 3D and 4D data with applications in structural
+and spatiotemporal modeling of macromolecules.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The course will give the students the tools to read and understand state-of-the-art
+papers in computational structural biology. In addition the goal is to learn to
+develop new algorithms for structural modeling of macromolecules, as well as 3D
+object recognition, deep learning, and probabilistic modeling.","
+1.Introduction to macromolecular structure
+2.Pattern recognition by point matching, structural alignment of proteins (pairwise
+and multiple)
+3.Protein folding algorithms, from Monte-Carlo to novel deep learning methods
+4.Pattern recognition by surface matching, algorithms for assembly of
+macromolecular complexes (pairwise and multiple)
+5.Volumetric matching algorithms, structural modeling with Electron Microscopy
+(EM) data
+6.Structural modeling with distance restraints based on cross-linking mass
+spectrometry datasets
+page 2 / 3
+7.Integration of multiple datasets
+8.Handling uncertainty in the data
+9. Molecular dynamics and random walk
+Required Reading:
+N/A
+Additional Reading Material:","
+Written / Oral / Practical Exam 20 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 40 %
+Other 40 %","
+No biological background is needed. The course is focused on general methods for
+3D datasets with applications in Structural Biology.
+The grade consists mainly of the research project/hackathon (40%), 3-4 exercises
+(40%) and final quiz (20%).
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,3D Data Processing in Structural Biology
+76908,B,4,2,English,"
+0
+Teaching arrangement and method of instruction: Frontal lectures and exercises,
+together with home assignments, which will be composed of both analytical
+questions as well as numerical simulations.","
+Dynamics of Computation in the Brain introduces basic principles in the study of
+the dynamics of neural networks in the brain","
+The aim of the course is to provide students with basic concepts of storage and
+processing of information in neural networks, to equip them with analytical and
+numerical methods in the study and application of neural network models. In
+particular, the course focuses on concepts and methods of dynamics and their
+application to neural networks.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Students should be able to find fixed points and perform stability analysis on non-
+linear systems.
+Students should be able to demonstrate understanding of associative memory
+models via Hopfield Networks, feature selectivity via Ring Models, decision making
+models, and the balanced state network.","
+-Linear and non-linear dynamics of rate models of neural network dynamics.
+- Hopfield Model for associative memory
+- Ring Model for feature selectivity
+- Adaptation and Stochastic Models for Perceptual Rivalry
+page 2 / 3
+- Decision Making Networks
+- Asynchronous Irregular Spiking by Balanced State Networks
+Required Reading:
+There is no required reading.
+Additional Reading Material:
+Will be given in class","
+Written Exam % 75
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 25 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Dynamics of Computation in the Brain
+67518,A,3,2,English,"
+100
+Teaching arrangement and method of instruction: Lectures and active programming
+exercises","
+This course is a companion course to 67508, which must be taken previously or at
+the same time. In this course, we will learn about and implement various algorithms
+for privacy-preserving data analysis. We will also implement attacks against publicly
+available data and against privatized data.","
+Students will gain hands-on familiarity with the main concepts from differential
+privacy, with various heuristic approaches to privacy, and with major types of
+attacks against sensitive data. Students will gain exposure to important underlying
+concepts.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Implement and evaluate privacy-preserving algorithms and attacks against
+sensitive data.
+Discuss strengths and weaknesses of various approaches to preserving privacy in
+data analysis.","
+linkage attacks, reconstruction attacks, membership attacks, differential privacy
+programming environment, Laplace and Gaussian mechanisms, private machine
+learning, private synthetic data, local and shuffle models of differential privacy,
+privacy via subsampling, attacks on and protections for neural networks
+Required Reading:
+Free pdf textbook.
+page 2 / 3
+""The Algorithmic Foundations of Differential Privacy"" by Dwork and Roth
+Additional Reading Material:","
+Active Participation / Team Assignment 30 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 70 %","
+Prior background in machine learning (equivalent to IML) will be beneficial but is
+not required. For students without background in machine learning, there will be
+some independent learning required over Hanukkah, before we get to related
+topics.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Applied Data Privacy
+67521,B,5,1,Hebrew,"
+100
+Teaching arrangement and method of instruction: Lectures, TA sessions תexercises
+and quizzes.","
+The course consists of three parts. The first part examines the computational
+strength of simple computational models, such as automata, and the formal
+representation of the languages recognizable by these models. The second part
+deals with the computational abilities and limitations of a general (Turing complete)
+computer. The last part focuses on quantifying the computational resources, such
+as time and space, required for deciding different classes of computational
+problems.","
+to help students understand the topics that the course covers
+Learning outcomes - On successful completion of this module, students should be
+able to:
+To answer questions pertaining to the material of the course","
+Possible specific subjects include:
+Automata and formal languages: Finite automata and regular languages, closure
+properties, determinization, minimality, context free languages, grammars,
+pushdown automata.
+Computability: The Turing machine model, decidability and undecidability,
+reductions.
+page 2 / 3
+Complexity: Time and space complexity. The classes P, NP, NLOGSPACE, PSPACE
+and completeness for these classes. Heirarchy theorems. Other advanced subjects.
+Required Reading:
+None
+Additional Reading Material:
+Introduction to the Theory of Computation by Michael Sipser","
+Written Exam % 80
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %
+Mid-terms exams 10 %","
+A minimal grade of 60 in the final test is required in order to successfully pass the
+course. We will not take active action against students who skip classes, but for
+most students attendance in both classes and TA sessions is essential for optimal
+learning.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Computational Models Computability and Complexity
+80721,B,3,1,Hebrew,"
+100
+Teaching arrangement and method of instruction: Lecture","
+Study some basics of the probabilistic method","
+The probabilistic method is central to modern combinatorics. It is also closely
+related to computer science. The purpose of this course is to acquaint the students
+with the fundamentals of this field
+Learning outcomes - On successful completion of this module, students should be
+able to:
+1. The student will know how to use the basic toolbox of the probabilistic method
+2. The student will know, given a problem in combinatorics, to recognize the
+probabilistic tools which can be suitable for its solution.","
+Chapters 1 - 8 in Alon Spencer, and perhaps some other advanced topics
+Required Reading:
+The probabilistic Lense, by Alon and Spencer
+Additional Reading Material:
+Relevant articles from current literature","
+Essay / Project / Final Assignment / Home Exam / Referat 50 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %
+page 2 / 3","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,THE PROBABILISTIC METHOD IN COMBINATORICS
+67537,B,4,1,Hebrew,"
+NA
+Teaching arrangement and method of instruction: Reading papers and a guided
+project","
+Project and tutorial project supervised by faculty researchers. Participating
+requires teacher's approval.","
+Familiarity and experience with relevant research subject in computer science.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+NA","
+NA
+Required Reading:
+NA
+Additional Reading Material:
+NA
+page 2 / 3","
+Personal Guide / Tutor / Team Evaluation 100 %","
+Registration for this course requires written email approval of Prof. Leo Joskowicz
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Tutorial Work
+67916,B,2,2,English and Hebrew,"
+80%
+Teaching arrangement and method of instruction: Lecture","
+This course deals with developing techniques for analyzing the required quantity
+and quality of data (measurements) in order to solve various problems in statistics,
+engineering, computer science and data science. We will see several approaches for
+developing bounds for such problems, and demonstrate how they are applied in
+specific examples.
+We will rely on information theoretic tools.","
+Provide tools for understanding what can and what cannot be inferred in of high-
+dimensional statistical problems.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+The students will be familiar with various information theoretic bounding
+techniques for statistical inference, and will be able to apply them to diverse
+problems.","
+We will learn how to develop bounds on the estimation error of algorithms, based
+on:
+-2-points methods (Le Cam's method)
+-Mutual information and the rate distortion function
+-Decay of information along graphs and networks using strong data processing
+inequalities
+-The increase of information in streaming/sequential models
+Required Reading:
+Lecture notes and selected papers
+page 2 / 3
+Additional Reading Material:","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+The mathematical derivations in this course are somewhat challenging, and
+requires fluency in probability. Prior knowledge in information theory is not
+required, but is helpful.
+Undergraduate students may enroll with the lecturer's approval.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,Information Theoretic Methods in Statistics
+67808,B,4,1,Hebrew,"
+0
+Teaching arrangement and method of instruction: Frontal lectures followed by in-
+depth study in smaller groups and by practical exercises in solving some key issues
+in OS.","
+The course provides a detailed overview of what operating systems do and how
+they work: their role, hardware support, performance as a function of the workload,
+processes and process scheduling, process interactions, address space, memory
+management and paging, file abstraction, inter-process communication, and
+distributed systems.","
+Expose students to the fundamentals principles in Operating Systems, the
+challenges and the techniques used to achieve the desired performance.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Better understand how operating systems work and why they operate the way
+they do. Gain practical experience in tackling some key challenges in operating
+systems’ design and functionality.","
+Syllabus:
+1. Introduction -- The role of an operating system -- Hardware support for the
+operating system
+2. Performance evaluation -- The effect of workloads on operating systems
+performance -- basic notions in queuing analysis
+3. Processes -- The process abstraction -- Threads -- Multiprogramming -- Process
+and thread scheduling
+4. Concurrency -- Mutual exclusion -- Semaphores and locks -- Deadlock prevention
+page 2 / 3
+and avoidance
+5. Memory management -- Virtual memory and address mapping -- Segmentation
+and contiguous allocation -- Demand paging -- Page replacement algorithms --
+Caching
+6. File systems -- The file abstraction -- File naming and directories -- Access
+permissions and protection -- Data access -- File layout on disk
+7. Communication -- Interfaces for inter-process communication -- Distributed
+system structures and client-server systems -- Communication protocols -- Basic
+notions of TCP/IP -- Distributed systems services
+8. Advanced topics in OS (such as virtualization, multicore, cloud) if time permits
+Required Reading:
+NA
+Additional Reading Material:
+1. Stallings / Operating systems
+2. Silberschatz, Galvin, and Gagne / Operating Systems Concepts
+3. Tanenbaum / Modern Operating Systems
+4. Bach / The Design of the UNIX Operating System
+5. Feitelson / Operating Systems Notes (class notes)","
+Written / Oral / Practical Exam 60 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 40 %","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Operating Systems
+67604,B,4,2,English and Hebrew,"
+50% in class, last (4th) hour will be an exercise. Attendance in the exercise is
+recommended but not required
+Teaching arrangement and method of instruction: Lecture and python programming
+assignments.","
+Using visual input in order to understand the geometry of the world around us
+(Mapping) and our position in it (Localization) is something our brain excel at. Our
+goal is performing the same task automatically with higher accuracy.
+Computer vision based navigation (Vision Aided Navigation) is a research area
+where navigation systems for robotics and vehicles are built using image processing
+and computer vision methods such as Simultaneous Localization And Mapping
+(SLAM).","
+The course will cover a number of basic algorithmic building blocks and will
+present an end to end system that uses them to obtain a working navigation
+solution. We will present the principles of the methods for understanding the 3D
+world from 2D images and tackle the challenge of implementing a robust system
+that works in the a real world.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Build an end to end project that performs navigation and self-localization given a
+sequence of input images. Understanding basic SLAM principles and ability to utilize
+relevant algorithms.","
+Homogeneous coordinates, Projective Geometry, Pinhole Camera Model, Image
+Rectification, RANSAC, SIFT, Least Square Triangulation, PNP, Covariance Matrix,
+Mahalanobis Distance, Marginalization, Conditioning, Graphical Models, Bundle
+Adjustment, Pose Graph, Loop Closure, Fundamental Matrix, Epipole.
+Required Reading:
+page 2 / 3
+None
+Additional Reading Material:","
+Essay / Project / Final Assignment / Home Exam / Referat 40 %
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 50 %
+Other 10 %","
+The course is intended for MSc students (but open also to third year BSc students),
+who are interested in practicing SLAM techniques. Also highly recommended for
+PhD students with interest in this area.
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Slam - Video Navigation
+67392,A,4,1,Hebrew,"
+There are no attendance requirements.
+Teaching arrangement and method of instruction: Lectures and home assignments.","
+This course introduces the basic paradigms and principles of cryptography
+emphasizing their scientific nature. Students will be exposed to a variety of
+cryptographic tools and systems such as encryption schemes, and digital
+signatures, zero-knowledge proofs, and more.","
+See course description.
+Learning outcomes - On successful completion of this module, students should be
+able to:
+See course description.","
+Symmetric cryptography, including pseudorandom generators, pseudorandom
+functions, hash functions.
+Asymmetric cryptography, including digital signatures, public-key encryption, key
+exchange, and secure computation
+Required Reading:
+Required reading material will be provided as the course progresses.
+Additional Reading Material:
+Additional reading material will be provided as the course progresses.","
+Written Exam % 90
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 10 %
+page 2 / 3","
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",True,Introduction to Cryptography
+67939,B,2,2,English and Hebrew,"
+0
+Teaching arrangement and method of instruction: Lectures","
+The course will discuss advanced topics in learning theory. This year we will focus
+on neural network theory","
+Study modern research techniques and results in learning theory
+Learning outcomes - On successful completion of this module, students should be
+able to:
+Use the tools covered in class to read and do research in learning theory","
+1. Basic Concepts in Learning Theory - Generalization and Computational
+Complexity
+2. Generalization of Neural Networks
+3. Computational Complexity of Neural Networks
+Required Reading:
+None
+Additional Reading Material:
+None","
+Submission assignments during the semester: Exercises / Essays / Audits / Reports
+/ Forum / Simulation / others 100 %","
+page 2 / 3
+Powered by TCPDF (www.tcpdf.org)
+page 3 / 3",False,TOPICS IN LEARNING THEORY
